@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-10-14T00:05:02Z",
+        "event" : "projectCreated",
+        "id" : "62BB77DF-A4E5-4D0D-AF97-01DC635E6B25",
+        "subtitle" : "MatTypeClassifier",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Andrew Smith",
+  "createdDate" : "2026-10-14T00:05:02Z",
+  "description" : "",
+  "id" : "3FBD2106-AD5C-4CB3-8F48-D52B94D51B9D",
+  "license" : "GPLv3",
+  "location" : "",
+  "modifiedDate" : "2026-10-14T00:05:02Z",
+  "projectName" : "MatTypeClassifier",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "imageClassifier",
+  "title" : "Image Classification",
+  "version" : "1.1"
+}

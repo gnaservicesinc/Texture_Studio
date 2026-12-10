@@ -1,0 +1,31 @@
+{
+  "activityEntities" : [
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2026-10-14T16:07:07Z",
+        "event" : "dataSourceCreated",
+        "id" : "2417A614-BC14-4536-8673-F792A8984500",
+        "subtitle" : "b",
+        "title" : "Data Source Created"
+      }
+    ]
+  ],
+  "createdDate" : "2026-10-14T16:07:07Z",
+  "dataPathRelativeToProjectURL" : "../../../../../LoomSort/b/",
+  "dataResult" : {
+    "createdDate" : "2026-10-14T16:07:07Z",
+    "dataSourceID" : "EC2053C3-0829-4D6C-80C0-E5CB41C9FDEC",
+    "dataURL" : "file:///opt/LoomSort/b/"
+  },
+  "dataURL" : "file:///opt/LoomSort/b/",
+  "experimentIDs" : [
+    "075821CA-5F38-4BFB-9723-B05F2DDDFE1E"
+  ],
+  "id" : "EC2053C3-0829-4D6C-80C0-E5CB41C9FDEC",
+  "modifiedDate" : "2026-10-14T16:07:07Z",
+  "pathType" : 0,
+  "preferredFilename" : "b",
+  "title" : "b",
+  "version" : "1.0"
+}

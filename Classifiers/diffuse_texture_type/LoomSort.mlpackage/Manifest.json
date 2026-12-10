@@ -1,0 +1,24 @@
+{
+    "fileFormatVersion": "1.0.0",
+    "itemInfoEntries": {
+        "015512BC-6C61-4B10-8EA9-53504E77C7D1": {
+            "author": "com.apple.CoreML",
+            "description": "External FeatureDescription Overlay",
+            "name": "FeatureDescriptions.json",
+            "path": "com.apple.CoreML/FeatureDescriptions.json"
+        },
+        "8BA3C867-50EC-4743-8898-32F879B6EE5F": {
+            "author": "com.apple.CoreML",
+            "description": "External Metadata Overlay",
+            "name": "Metadata.json",
+            "path": "com.apple.CoreML/Metadata.json"
+        },
+        "DB2EEDEC-BC9F-4A1E-B859-938983B78799": {
+            "author": "com.apple.CoreML",
+            "description": "CoreML Model Specification",
+            "name": "LoomSort.mlmodel",
+            "path": "com.apple.CoreML/LoomSort.mlmodel"
+        }
+    },
+    "rootModelIdentifier": "DB2EEDEC-BC9F-4A1E-B859-938983B78799"
+}

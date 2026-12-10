@@ -1,0 +1,4498 @@
+{
+  "activityEntities" : [
+    "trainingStarted",
+    [
+      {
+        "createdDate" : "2026-10-14T16:53:03Z",
+        "event" : "trainingStarted",
+        "id" : "8CA5FEC1-7CAD-4A42-A173-30EAB2B71BCF",
+        "subtitle" : "25,000 iterations",
+        "title" : "Training Started"
+      }
+    ],
+    "trainingDataAdded",
+    [
+      {
+        "createdDate" : "2026-10-14T16:52:38Z",
+        "event" : "trainingDataAdded",
+        "id" : "426100B5-25B0-4C87-8B58-D093D09DB7DA",
+        "subtitle" : "Create ML Classifier Data-6be3b6b7",
+        "title" : "Training Data Added"
+      }
+    ],
+    "trainingFinished",
+    [
+      {
+        "createdDate" : "2026-10-14T16:53:24Z",
+        "event" : "trainingFinished",
+        "id" : "45C8531F-419A-41A5-82D1-6A4B45A2C4BD",
+        "subtitle" : "Model converged at 21 iterations",
+        "title" : "Training Completed"
+      }
+    ],
+    "validationDataAdded",
+    [
+      {
+        "createdDate" : "2026-10-14T16:52:44Z",
+        "event" : "validationDataAdded",
+        "id" : "0F83EDAC-90FE-4F06-A253-D50C2AC5DEF1",
+        "subtitle" : "fioaishjpjzksd",
+        "title" : "Validation Data Added"
+      }
+    ],
+    "experimentCreated",
+    [
+      {
+        "createdDate" : "2026-10-14T16:51:46Z",
+        "event" : "experimentCreated",
+        "id" : "ABA1CC5F-67A1-42F1-88E9-96D45BF5BA70",
+        "subtitle" : "LoomSort4",
+        "title" : "Model Source Created"
+      }
+    ]
+  ],
+  "createdDate" : "2026-10-14T16:51:46Z",
+  "evaluationContainerEntity" : {
+    "createdDate" : "2026-10-14T16:53:24Z",
+    "evaluationEntities" : [
+      {
+        "analysedDataType" : "none",
+        "createdDate" : "2026-10-14T16:53:24Z",
+        "dataResult" : {
+
+        },
+        "id" : "6d7ecc2c-86ba-4f34-81b2-70431f14efb1"
+      }
+    ],
+    "id" : "b87b2bd8-80f1-491c-a0a7-59019a19cfbc",
+    "modifiedDate" : "2026-10-14T16:53:24Z",
+    "previewType" : "imageClassifier",
+    "testingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-10-14T16:51:46Z",
+      "dataResult" : {
+        "createdDate" : "2026-10-14T16:51:46Z"
+      },
+      "id" : "07744127-6a89-42b9-849d-eb6a926a7698"
+    },
+    "trainingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-10-14T16:51:46Z",
+      "dataResult" : {
+        "classesCount" : 14,
+        "createdDate" : "2026-10-14T16:51:46Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "details" : [
+              "file:///opt/ipde/sources_mats/bamboo_wall_02/bamboo_wall_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/FabricSubstance003/FabricSubstance003_COMPILED_baseColor_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_10/brick_wall_10_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/coated_pine/coated_pine_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/marble_tiles/marble_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/farm_soil/farm_soil_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_floor_01/wooden_floor_01_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Stone%20Tile%20Wall/stone_tile_wall_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_slab_wall/concrete_slab_wall_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/dark_paneled_wood/dark_paneled_wood_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Leather%20Red%2003/leather_red_03_col_1_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/snow015/Snow015_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Floor%20Tiles%2006/floor_tiles_06_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Farm%20Furrows/farm_furrows_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/whitewashed_brick/whitewashed_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/marble_rock_01/marble_rock_01_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/winter_leaves/winter_leaves_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/snow013/Snow013_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/mud_forest/mud_forest_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Tree%20Bark%2003/tree_bark_03_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/white_stucco/white_stucco_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/knotted_pine_bark/knotted_pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/HUMAN_PHOTO_rocks.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_3752112802.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Drywall/HUMAN_PHOTO_wallpaper.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel%20Embedded%20Concrete%2002/gravel_embedded_concrete_02_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Bricks/AI_GEN_Brick_03.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/white_stucco_02/white_stucco_02_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/snow_floor/snow_floor_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/old_wooden_floor_02/old_wooden_floor_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/dirt/dirt_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/White%20Rough%20Plaster/white_rough_plaster_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/cement_2.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/Dark%20Rock%2002/dark_rock_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/green_metal_rust/green_metal_rust_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Face%2003/rock_face_03_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/broken_brick_wall/broken_brick_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/wood_planks/wood_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/dry_riverbed_rock/dry_riverbed_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2002/marble_cliff_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/wood_inlaid_stone_wall/wood_inlaid_stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_11/brick_wall_11_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel%20Floor%2003/gravel_floor_03_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/wood_chip_path/wood_chip_path_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/dry_decay_leaves/dry_decay_leaves_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/wood_table/wood_table_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Japanese%20Camphor%20Bark/japanese_camphor_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/ClaySubstance001/ClaySubstance001_COMPILED_baseColor_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Cardboard_02/Cardboard002_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/brown_floor_tiles/brown_floor_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/forest_floor/forest_floor_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/square_tiles_03/square_tiles_03_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Fever%20Tree%20Bark/fever_tree_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/forest_ground_06/forest_ground_06_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Rock%2002/marble_rock_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/forest_leaves_03/forest_leaves_03_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2005/marble_cliff_05_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_pavement_02/concrete_pavement_02_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Brown%2001/bark_brown_01_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/plastered_wall/plastered_wall_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Pine%20Bark/pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/bamboo_wall_03/bamboo_wall_03_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/terracotta_floor_tiles/terracotta_floor_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Face%2004/rock_face_04_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric069/Fabric069_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/Leaf%20Scattered%20Gravel/leaf_scattered_gravel_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Asphalt%2007/asphalt_07_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Wood/a_diffusemapsurfaces_diffuse_map_of_a_wooden_polls_462353885.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/red_brick_03/red_brick_03_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Willow/bark_willow_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/multicolored_pebble_floor/multicolored_pebble_floor_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric077/Fabric077_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/Macro%20Flour/macro_flour_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Wall%2010/rock_wall_10_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Patterned%20Terracotta%20Tiling/patterned_terracotta_tiling_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Rock%2001/marble_rock_01_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_barrel/wooden_barrel_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Anti%20Skid%20Tiles/anti_skid_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/pine_bark/pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Willow%2002/bark_willow_02_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/PlasticSubstance003/PlasticSubstance003_COMPILED_baseColor_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_03/rusty_metal_03_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Cardboard%2001/Cardboard_01_color_1K.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/Metasequoia%20Bark/metasequoia_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/asphalt_snow/asphalt_snow_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/weathered_plank_siding/weathered_plank_siding_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2006/marble_cliff_06_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/coated_pine_02/coated_pine_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_grid/rusty_metal_grid_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/excavated_soil_wall/excavated_soil_wall_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Cliff%20Side/cliff_side_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Rusty%20Metal/rusty_metal_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_2670448274.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/stacked_brick_wall/stacked_brick_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Flour/flour_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Raw%20Wooden%20Floor%2001/raw_wooden_floor_01_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Leather037/Leather037_1K-PNG_Color.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/rough_pine_door/rough_pine_door_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/stacked_stone_wall/stacked_stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/hinoki_planks/hinoki_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/weathered_peeling_timber/weathered_peeling_timber_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Chinese%20Cedar%20Bark/chinese_cedar_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/snow_01/snow_01_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/cement.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/plastered_wall_05/plastered_wall_05_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/sparse_grass/sparse_grass_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/clay_plaster/clay_plaster_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/raw_plank_wall/raw_plank_wall_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Ground/a_diffusemapsurfaces_diffuse_map_of_mud_269142344.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_layers/concrete_layers_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/forest_ground_05/forest_ground_05_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Red%20Mud%20Stones/red_mud_stones_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/seaworn_stone_tiles/seaworn_stone_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Wood/AI_GEN_wood_01.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/rocks_ground_01/rocks_ground_01_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Stone%20Wall/stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Plastic002/Plastic002_1K-PNG_Color.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/grey_tiles/grey_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/dry_river_pebbles/dry_river_pebbles_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Sakura%20Bark/sakura_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Eucalyptus%20Bark/eucalyptus_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Paper003/Paper003_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/damaged_concrete_floor/damaged_concrete_floor_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/LeatherSubstance006/LeatherSubstance006_COMPILED_baseColor_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Ground/a_diffusemapsurfaces_diffuse_map_of_dirt_1429195436.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_floor_02/wooden_floor_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/long_white_tiles/long_white_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Patterned%20Paving%2002/patterned_paving_02_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Lichen%20Rock/lichen_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/interior_tiles/interior_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/marble_cliff_03/marble_cliff_03_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Tiger%20Rock/tiger_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Square%20Pavers/square_pavers_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/baseball_playground/baseball_playground_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/wicker013/Wicker013_1K-PNG_Color.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/japanese_cedar_planks/japanese_cedar_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2004/marble_cliff_04_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_006/brick_wall_006_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Brown%2002/bark_brown_02_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric085/Fabric085_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/wood_shutter/wood_shutter_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Granite%20Tile%2004/granite_tile_04_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/playground_sand/playground_sand_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_005/brick_wall_005_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/oriented_strand_board/oriented_strand_board_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/painted_worn_brick/painted_worn_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/seaworn_sandstone_brick/seaworn_sandstone_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/bamboo_wall/bamboo_wall_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel/gravel_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Denim%20Fabric%2002/denmin_fabric_02_diff_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/blue_metal_plate/blue_metal_plate_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/stained_pine/stained_pine_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_shutter/rusty_metal_shutter_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/FabricSubstance007/FabricSubstance007_COMPILED_baseColor_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/Paper005/Paper005_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/metal_plate/metal_plate_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Trident%20Maple%20Bark/trident_maple_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/snow014/Snow014_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Leaves%20Forest%20Ground/leaves_forest_ground_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Leather%20Red%2002/leather_red_02_col_1_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/snow_02/snow_02_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Bark/AI_GEN_bark.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/red_brick/red_brick_diff_1k.png",
+              [
+                "Bricks"
+              ]
+            ],
+            "labelStats" : {
+              "Bark" : 16,
+              "Bricks" : 16,
+              "Cement Concrete Pavement" : 10,
+              "Drywall" : 8,
+              "Fabric" : 6,
+              "Ground" : 13,
+              "Leather" : 6,
+              "Medium Particles" : 6,
+              "Metal" : 8,
+              "Paper" : 4,
+              "Rock Cliff Marble" : 15,
+              "Small Particles" : 14,
+              "Tiles And Pavers" : 18,
+              "Wood" : 25
+            }
+          },
+          "issues" : [
+            {
+              "description" : "14 classes found, including Wood, Tiles And Pavers, Bark",
+              "severity" : "debug"
+            },
+            {
+              "description" : "165 images found, automatically creating validation set",
+              "severity" : "good"
+            },
+            {
+              "description" : "Smallest class is \"Paper\" with 4 images",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Wood\" with 25 images",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "classCount" : 14,
+            "sampleCount" : 165
+          }
+        },
+        "dataSourceID" : "CF6EA341-EEE3-480F-A93A-BBD60454003B",
+        "dataURL" : "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/",
+        "itemsCount" : 165
+      },
+      "dataSourceID" : "CF6EA341-EEE3-480F-A93A-BBD60454003B",
+      "evaluationResult" : {
+        "imageClassifier" : {
+          "accuracy" : 1,
+          "confusionMatrix" : [
+            {
+              "actual" : "Bark",
+              "count" : 32,
+              "expected" : "Bark"
+            },
+            {
+              "actual" : "Bricks",
+              "count" : 32,
+              "expected" : "Bricks"
+            },
+            {
+              "actual" : "Cement Concrete Pavement",
+              "count" : 20,
+              "expected" : "Cement Concrete Pavement"
+            },
+            {
+              "actual" : "Drywall",
+              "count" : 16,
+              "expected" : "Drywall"
+            },
+            {
+              "actual" : "Fabric",
+              "count" : 12,
+              "expected" : "Fabric"
+            },
+            {
+              "actual" : "Ground",
+              "count" : 26,
+              "expected" : "Ground"
+            },
+            {
+              "actual" : "Leather",
+              "count" : 12,
+              "expected" : "Leather"
+            },
+            {
+              "actual" : "Medium Particles",
+              "count" : 12,
+              "expected" : "Medium Particles"
+            },
+            {
+              "actual" : "Metal",
+              "count" : 16,
+              "expected" : "Metal"
+            },
+            {
+              "actual" : "Paper",
+              "count" : 8,
+              "expected" : "Paper"
+            },
+            {
+              "actual" : "Rock Cliff Marble",
+              "count" : 30,
+              "expected" : "Rock Cliff Marble"
+            },
+            {
+              "actual" : "Small Particles",
+              "count" : 28,
+              "expected" : "Small Particles"
+            },
+            {
+              "actual" : "Tiles And Pavers",
+              "count" : 36,
+              "expected" : "Tiles And Pavers"
+            },
+            {
+              "actual" : "Wood",
+              "count" : 50,
+              "expected" : "Wood"
+            }
+          ],
+          "statsByLabel" : {
+            "Bark" : {
+              "count" : 32,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Bricks" : {
+              "count" : 32,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Cement Concrete Pavement" : {
+              "count" : 20,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Drywall" : {
+              "count" : 16,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Fabric" : {
+              "count" : 12,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Ground" : {
+              "count" : 26,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Leather" : {
+              "count" : 12,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Medium Particles" : {
+              "count" : 12,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Metal" : {
+              "count" : 16,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Paper" : {
+              "count" : 8,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Rock Cliff Marble" : {
+              "count" : 30,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Small Particles" : {
+              "count" : 28,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Tiles And Pavers" : {
+              "count" : 36,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Wood" : {
+              "count" : 50,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "id" : "1cbe946d-8610-40e4-900a-1abb69eddf11"
+    },
+    "validationEvaluationEntity" : {
+      "analysedDataType" : "datasource",
+      "createdDate" : "2026-10-14T16:51:46Z",
+      "dataResult" : {
+        "classesCount" : 14,
+        "createdDate" : "2026-10-14T16:51:46Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "details" : [
+              "file:///opt/ipde/sources_mats/Chinese%20Cedar%20Bark/chinese_cedar_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Patterned%20Paving%2002/patterned_paving_02_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2004/marble_cliff_04_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Leather037/Leather037_1K-PNG_Color.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/white_stucco_02/white_stucco_02_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Granite%20Tile%2004/granite_tile_04_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/knotted_pine_bark/knotted_pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_grid/rusty_metal_grid_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Leaf%20Scattered%20Gravel/leaf_scattered_gravel_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/sparse_grass/sparse_grass_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel/gravel_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Flour/flour_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Leather%20Red%2002/leather_red_02_col_1_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/Square%20Pavers/square_pavers_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_barrel/wooden_barrel_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Asphalt%2007/asphalt_07_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/japanese_cedar_planks/japanese_cedar_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/playground_sand/playground_sand_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Paper005/Paper005_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/forest_ground_05/forest_ground_05_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/green_metal_rust/green_metal_rust_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Cardboard_02/Cardboard002_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/marble_tiles/marble_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Tiger%20Rock/tiger_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/white_stucco/white_stucco_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/FabricSubstance007/FabricSubstance007_COMPILED_baseColor_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/mud_forest/mud_forest_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Willow%2002/bark_willow_02_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/stacked_stone_wall/stacked_stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/wood_chip_path/wood_chip_path_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/metal_plate/metal_plate_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Pine%20Bark/pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/ClaySubstance001/ClaySubstance001_COMPILED_baseColor_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/dry_river_pebbles/dry_river_pebbles_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Sakura%20Bark/sakura_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/whitewashed_brick/whitewashed_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2005/marble_cliff_05_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/forest_ground_06/forest_ground_06_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/wood_table/wood_table_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Rusty%20Metal/rusty_metal_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/coated_pine/coated_pine_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/excavated_soil_wall/excavated_soil_wall_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric085/Fabric085_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/snow_02/snow_02_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Wall%2010/rock_wall_10_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/snow_01/snow_01_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Fever%20Tree%20Bark/fever_tree_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Plastic002/Plastic002_1K-PNG_Color.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/brown_floor_tiles/brown_floor_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Dark%20Rock%2002/dark_rock_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/asphalt_snow/asphalt_snow_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel%20Embedded%20Concrete%2002/gravel_embedded_concrete_02_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Ground/a_diffusemapsurfaces_diffuse_map_of_dirt_1429195436.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/multicolored_pebble_floor/multicolored_pebble_floor_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Wood/AI_GEN_wood_01.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric077/Fabric077_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/Patterned%20Terracotta%20Tiling/patterned_terracotta_tiling_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/weathered_plank_siding/weathered_plank_siding_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Gravel%20Floor%2003/gravel_floor_03_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/dry_decay_leaves/dry_decay_leaves_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/bamboo_wall_02/bamboo_wall_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/painted_worn_brick/painted_worn_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/red_brick_03/red_brick_03_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Wood/a_diffusemapsurfaces_diffuse_map_of_a_wooden_polls_462353885.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_floor_02/wooden_floor_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/snow_floor/snow_floor_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_layers/concrete_layers_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/dry_riverbed_rock/dry_riverbed_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/forest_leaves_03/forest_leaves_03_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/wood_shutter/wood_shutter_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/rocks_ground_01/rocks_ground_01_diff_1k.png",
+              [
+                "Medium Particles"
+              ],
+              "file:///opt/ipde/sources_mats/wood_planks/wood_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Brown%2001/bark_brown_01_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/seaworn_sandstone_brick/seaworn_sandstone_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_03/rusty_metal_03_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/red_brick/red_brick_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_slab_wall/concrete_slab_wall_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/Anti%20Skid%20Tiles/anti_skid_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Ground/a_diffusemapsurfaces_diffuse_map_of_mud_269142344.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/FabricSubstance003/FabricSubstance003_COMPILED_baseColor_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/Metasequoia%20Bark/metasequoia_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/snow015/Snow015_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/interior_tiles/interior_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/weathered_peeling_timber/weathered_peeling_timber_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/PlasticSubstance003/PlasticSubstance003_COMPILED_baseColor_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/plastered_wall/plastered_wall_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Rock%2002/marble_rock_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Farm%20Furrows/farm_furrows_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_10/brick_wall_10_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Cardboard%2001/Cardboard_01_color_1K.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Face%2003/rock_face_03_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/bamboo_wall_03/bamboo_wall_03_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/wicker013/Wicker013_1K-PNG_Color.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Bark/AI_GEN_bark.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Trident%20Maple%20Bark/trident_maple_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Eucalyptus%20Bark/eucalyptus_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/clay_plaster/clay_plaster_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/cement.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/blue_metal_plate/blue_metal_plate_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Fabric069/Fabric069_1K-PNG_Color.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/coated_pine_02/coated_pine_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/long_white_tiles/long_white_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_2670448274.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Leaves%20Forest%20Ground/leaves_forest_ground_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/plastered_wall_05/plastered_wall_05_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/broken_brick_wall/broken_brick_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/White%20Rough%20Plaster/white_rough_plaster_diff_1k.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/concrete_pavement_02/concrete_pavement_02_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_006/brick_wall_006_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/terracotta_floor_tiles/terracotta_floor_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/oriented_strand_board/oriented_strand_board_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/LeatherSubstance006/LeatherSubstance006_COMPILED_baseColor_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/dirt/dirt_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Leather%20Red%2003/leather_red_03_col_1_1k.png",
+              [
+                "Leather"
+              ],
+              "file:///opt/ipde/sources_mats/marble_rock_01/marble_rock_01_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Stone%20Tile%20Wall/stone_tile_wall_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Raw%20Wooden%20Floor%2001/raw_wooden_floor_01_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/wood_inlaid_stone_wall/wood_inlaid_stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Cliff%20Side/cliff_side_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/farm_soil/farm_soil_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_005/brick_wall_005_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/raw_plank_wall/raw_plank_wall_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Denim%20Fabric%2002/denmin_fabric_02_diff_1k.png",
+              [
+                "Fabric"
+              ],
+              "file:///opt/ipde/sources_mats/baseball_playground/baseball_playground_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/Floor%20Tiles%2006/floor_tiles_06_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/HUMAN_PHOTO_rocks.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/dark_paneled_wood/dark_paneled_wood_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/square_tiles_03/square_tiles_03_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/wooden_floor_01/wooden_floor_01_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2002/marble_cliff_02_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Tree%20Bark%2003/tree_bark_03_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Lichen%20Rock/lichen_rock_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/hinoki_planks/hinoki_planks_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/damaged_concrete_floor/damaged_concrete_floor_diff_1k.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/Stone%20Wall/stone_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Bricks/AI_GEN_Brick_03.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/snow013/Snow013_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/marble_cliff_03/marble_cliff_03_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/Japanese%20Camphor%20Bark/japanese_camphor_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Rock%2001/marble_rock_01_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/winter_leaves/winter_leaves_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/seaworn_stone_tiles/seaworn_stone_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/cement_2.png",
+              [
+                "Cement Concrete Pavement"
+              ],
+              "file:///opt/ipde/sources_mats/snow014/Snow014_1K-PNG_Color.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/rough_pine_door/rough_pine_door_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/Macro%20Flour/macro_flour_diff_1k.png",
+              [
+                "Small Particles"
+              ],
+              "file:///opt/ipde/sources_mats/pine_bark/pine_bark_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Paper003/Paper003_1K-PNG_Color.png",
+              [
+                "Paper"
+              ],
+              "file:///opt/ipde/sources_mats/grey_tiles/grey_tiles_diff_1k.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Drywall/HUMAN_PHOTO_wallpaper.png",
+              [
+                "Drywall"
+              ],
+              "file:///opt/ipde/sources_mats/Marble%20Cliff%2006/marble_cliff_06_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ],
+              "file:///opt/ipde/sources_mats/stained_pine/stained_pine_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/stacked_brick_wall/stacked_brick_wall_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/LoomSort/fioaishjpjzksd/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_3752112802.png",
+              [
+                "Tiles And Pavers"
+              ],
+              "file:///opt/ipde/sources_mats/Red%20Mud%20Stones/red_mud_stones_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/forest_floor/forest_floor_diff_1k.png",
+              [
+                "Ground"
+              ],
+              "file:///opt/ipde/sources_mats/brick_wall_11/brick_wall_11_diff_1k.png",
+              [
+                "Bricks"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Willow/bark_willow_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/bamboo_wall/bamboo_wall_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/old_wooden_floor_02/old_wooden_floor_02_diff_1k.png",
+              [
+                "Wood"
+              ],
+              "file:///opt/ipde/sources_mats/rusty_metal_shutter/rusty_metal_shutter_diff_1k.png",
+              [
+                "Metal"
+              ],
+              "file:///opt/ipde/sources_mats/Bark%20Brown%2002/bark_brown_02_diff_1k.png",
+              [
+                "Bark"
+              ],
+              "file:///opt/ipde/sources_mats/Rock%20Face%2004/rock_face_04_diff_1k.png",
+              [
+                "Rock Cliff Marble"
+              ]
+            ],
+            "labelStats" : {
+              "Bark" : 16,
+              "Bricks" : 16,
+              "Cement Concrete Pavement" : 10,
+              "Drywall" : 8,
+              "Fabric" : 6,
+              "Ground" : 13,
+              "Leather" : 6,
+              "Medium Particles" : 6,
+              "Metal" : 8,
+              "Paper" : 4,
+              "Rock Cliff Marble" : 15,
+              "Small Particles" : 14,
+              "Tiles And Pavers" : 18,
+              "Wood" : 25
+            }
+          },
+          "issues" : [
+            {
+              "description" : "14 classes found, including Wood, Tiles And Pavers, Bark",
+              "severity" : "debug"
+            },
+            {
+              "description" : "165 images found, automatically creating validation set",
+              "severity" : "good"
+            },
+            {
+              "description" : "Smallest class is \"Paper\" with 4 images",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Wood\" with 25 images",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "classCount" : 14,
+            "sampleCount" : 165
+          }
+        },
+        "dataSourceID" : "B96A3365-302F-42F7-9D89-B60254E5E99E",
+        "dataURL" : "file:///opt/LoomSort/fioaishjpjzksd/",
+        "itemsCount" : 165
+      },
+      "dataSourceID" : "B96A3365-302F-42F7-9D89-B60254E5E99E",
+      "evaluationResult" : {
+        "imageClassifier" : {
+          "accuracy" : 1,
+          "confusionMatrix" : [
+            {
+              "actual" : "Bark",
+              "count" : 16,
+              "expected" : "Bark"
+            },
+            {
+              "actual" : "Bricks",
+              "count" : 16,
+              "expected" : "Bricks"
+            },
+            {
+              "actual" : "Cement Concrete Pavement",
+              "count" : 10,
+              "expected" : "Cement Concrete Pavement"
+            },
+            {
+              "actual" : "Drywall",
+              "count" : 8,
+              "expected" : "Drywall"
+            },
+            {
+              "actual" : "Fabric",
+              "count" : 6,
+              "expected" : "Fabric"
+            },
+            {
+              "actual" : "Ground",
+              "count" : 13,
+              "expected" : "Ground"
+            },
+            {
+              "actual" : "Leather",
+              "count" : 6,
+              "expected" : "Leather"
+            },
+            {
+              "actual" : "Medium Particles",
+              "count" : 6,
+              "expected" : "Medium Particles"
+            },
+            {
+              "actual" : "Metal",
+              "count" : 8,
+              "expected" : "Metal"
+            },
+            {
+              "actual" : "Paper",
+              "count" : 4,
+              "expected" : "Paper"
+            },
+            {
+              "actual" : "Rock Cliff Marble",
+              "count" : 15,
+              "expected" : "Rock Cliff Marble"
+            },
+            {
+              "actual" : "Small Particles",
+              "count" : 14,
+              "expected" : "Small Particles"
+            },
+            {
+              "actual" : "Tiles And Pavers",
+              "count" : 18,
+              "expected" : "Tiles And Pavers"
+            },
+            {
+              "actual" : "Wood",
+              "count" : 25,
+              "expected" : "Wood"
+            }
+          ],
+          "statsByLabel" : {
+            "Bark" : {
+              "count" : 16,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Bricks" : {
+              "count" : 16,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Cement Concrete Pavement" : {
+              "count" : 10,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Drywall" : {
+              "count" : 8,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Fabric" : {
+              "count" : 6,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Ground" : {
+              "count" : 13,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Leather" : {
+              "count" : 6,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Medium Particles" : {
+              "count" : 6,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Metal" : {
+              "count" : 8,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Paper" : {
+              "count" : 4,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Rock Cliff Marble" : {
+              "count" : 15,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Small Particles" : {
+              "count" : 14,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Tiles And Pavers" : {
+              "count" : 18,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            },
+            "Wood" : {
+              "count" : 25,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 1,
+                  "recall" : 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "id" : "ac77c80d-4cf8-4199-842b-218f9c343e09"
+    }
+  },
+  "evaluationEntity" : {
+    "analysedDataType" : "none",
+    "dataResult" : {
+
+    },
+    "id" : "85704a7b-8b46-49b5-b585-3c4454451f89"
+  },
+  "evaluationState" : "uninitialized",
+  "id" : "DF301476-67A8-40BB-BF88-E33830AA6358",
+  "modelEntity" : {
+    "createdDate" : "2026-10-14T16:51:46Z",
+    "experimentID" : "DF301476-67A8-40BB-BF88-E33830AA6358",
+    "id" : "EC0FE019-A2E4-4723-A25D-626730DF2DFB",
+    "modelURL" : "Models/LoomSort4.mlmodel",
+    "modifiedDate" : "2026-10-14T16:51:46Z",
+    "title" : "",
+    "version" : "1.0"
+  },
+  "modifiedDate" : "2026-10-14T16:53:24Z",
+  "preferredFilename" : "LoomSort4",
+  "settingEntity" : {
+    "algorithmType" : "maxEnt",
+    "augmentations" : [
+      "rotate",
+      "flip"
+    ],
+    "featureExtractorType" : "scenePrintV2",
+    "featureNames" : [
+
+    ],
+    "handActionClassifierAugmentations" : [
+
+    ],
+    "handPoseClassifierAugmentations" : [
+
+    ],
+    "harVideoAugmentations" : 0,
+    "iterationCount" : 25000,
+    "seedType" : "default",
+    "taskType" : "imageClassifier",
+    "transferLearningEmbeddingType" : "dynamic"
+  },
+  "snapshotRole" : {
+    "withoutSnapshots" : 0
+  },
+  "state" : "trained",
+  "title" : "Diffuse Texture Type Classifier 1",
+  "trainingEntity" : {
+    "analysedDataType" : "datasource",
+    "checkpointMetrics" : {
+      "25000" : {
+        "createdDate" : "2026-10-14T16:53:19Z",
+        "iteration" : 25000,
+        "metrics" : {
+
+        }
+      }
+    },
+    "dataResult" : {
+      "classesCount" : 14,
+      "createdDate" : "2026-10-14T16:51:46Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+          "details" : [
+            "file:///opt/ipde/sources_mats/bamboo_wall_02/bamboo_wall_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/FabricSubstance003/FabricSubstance003_COMPILED_baseColor_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_10/brick_wall_10_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/coated_pine/coated_pine_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/marble_tiles/marble_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/farm_soil/farm_soil_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_floor_01/wooden_floor_01_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Stone%20Tile%20Wall/stone_tile_wall_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_slab_wall/concrete_slab_wall_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/dark_paneled_wood/dark_paneled_wood_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Leather%20Red%2003/leather_red_03_col_1_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/snow015/Snow015_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Floor%20Tiles%2006/floor_tiles_06_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Farm%20Furrows/farm_furrows_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/whitewashed_brick/whitewashed_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/marble_rock_01/marble_rock_01_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/winter_leaves/winter_leaves_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/snow013/Snow013_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/mud_forest/mud_forest_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Tree%20Bark%2003/tree_bark_03_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/white_stucco/white_stucco_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/knotted_pine_bark/knotted_pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/HUMAN_PHOTO_rocks.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_3752112802.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Drywall/HUMAN_PHOTO_wallpaper.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel%20Embedded%20Concrete%2002/gravel_embedded_concrete_02_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Bricks/AI_GEN_Brick_03.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/white_stucco_02/white_stucco_02_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/snow_floor/snow_floor_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/old_wooden_floor_02/old_wooden_floor_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/dirt/dirt_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/White%20Rough%20Plaster/white_rough_plaster_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/cement_2.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/Dark%20Rock%2002/dark_rock_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/green_metal_rust/green_metal_rust_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Face%2003/rock_face_03_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/broken_brick_wall/broken_brick_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/wood_planks/wood_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/dry_riverbed_rock/dry_riverbed_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2002/marble_cliff_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/wood_inlaid_stone_wall/wood_inlaid_stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_11/brick_wall_11_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel%20Floor%2003/gravel_floor_03_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/wood_chip_path/wood_chip_path_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/dry_decay_leaves/dry_decay_leaves_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/wood_table/wood_table_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Japanese%20Camphor%20Bark/japanese_camphor_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/ClaySubstance001/ClaySubstance001_COMPILED_baseColor_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Cardboard_02/Cardboard002_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/brown_floor_tiles/brown_floor_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/forest_floor/forest_floor_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/square_tiles_03/square_tiles_03_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Fever%20Tree%20Bark/fever_tree_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/forest_ground_06/forest_ground_06_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Rock%2002/marble_rock_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/forest_leaves_03/forest_leaves_03_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2005/marble_cliff_05_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_pavement_02/concrete_pavement_02_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Brown%2001/bark_brown_01_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/plastered_wall/plastered_wall_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Pine%20Bark/pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/bamboo_wall_03/bamboo_wall_03_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/terracotta_floor_tiles/terracotta_floor_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Face%2004/rock_face_04_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric069/Fabric069_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/Leaf%20Scattered%20Gravel/leaf_scattered_gravel_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Asphalt%2007/asphalt_07_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Wood/a_diffusemapsurfaces_diffuse_map_of_a_wooden_polls_462353885.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/red_brick_03/red_brick_03_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Willow/bark_willow_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/multicolored_pebble_floor/multicolored_pebble_floor_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric077/Fabric077_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/Macro%20Flour/macro_flour_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Wall%2010/rock_wall_10_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Patterned%20Terracotta%20Tiling/patterned_terracotta_tiling_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Rock%2001/marble_rock_01_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_barrel/wooden_barrel_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Anti%20Skid%20Tiles/anti_skid_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/pine_bark/pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Willow%2002/bark_willow_02_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/PlasticSubstance003/PlasticSubstance003_COMPILED_baseColor_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_03/rusty_metal_03_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Cardboard%2001/Cardboard_01_color_1K.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/Metasequoia%20Bark/metasequoia_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/asphalt_snow/asphalt_snow_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/weathered_plank_siding/weathered_plank_siding_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2006/marble_cliff_06_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/coated_pine_02/coated_pine_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_grid/rusty_metal_grid_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/excavated_soil_wall/excavated_soil_wall_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Cliff%20Side/cliff_side_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Rusty%20Metal/rusty_metal_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_2670448274.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/stacked_brick_wall/stacked_brick_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Flour/flour_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Raw%20Wooden%20Floor%2001/raw_wooden_floor_01_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Leather037/Leather037_1K-PNG_Color.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/rough_pine_door/rough_pine_door_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/stacked_stone_wall/stacked_stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/hinoki_planks/hinoki_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/weathered_peeling_timber/weathered_peeling_timber_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Chinese%20Cedar%20Bark/chinese_cedar_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/snow_01/snow_01_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Cement%20Concrete%20Pavement/cement.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/plastered_wall_05/plastered_wall_05_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/sparse_grass/sparse_grass_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/clay_plaster/clay_plaster_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/raw_plank_wall/raw_plank_wall_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Ground/a_diffusemapsurfaces_diffuse_map_of_mud_269142344.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_layers/concrete_layers_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/forest_ground_05/forest_ground_05_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Red%20Mud%20Stones/red_mud_stones_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/seaworn_stone_tiles/seaworn_stone_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Wood/AI_GEN_wood_01.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/rocks_ground_01/rocks_ground_01_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Stone%20Wall/stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Plastic002/Plastic002_1K-PNG_Color.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/grey_tiles/grey_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/dry_river_pebbles/dry_river_pebbles_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Sakura%20Bark/sakura_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Eucalyptus%20Bark/eucalyptus_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Paper003/Paper003_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/damaged_concrete_floor/damaged_concrete_floor_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/LeatherSubstance006/LeatherSubstance006_COMPILED_baseColor_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Ground/a_diffusemapsurfaces_diffuse_map_of_dirt_1429195436.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_floor_02/wooden_floor_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/long_white_tiles/long_white_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Patterned%20Paving%2002/patterned_paving_02_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Lichen%20Rock/lichen_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/interior_tiles/interior_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/marble_cliff_03/marble_cliff_03_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Tiger%20Rock/tiger_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Square%20Pavers/square_pavers_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/baseball_playground/baseball_playground_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/wicker013/Wicker013_1K-PNG_Color.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/japanese_cedar_planks/japanese_cedar_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2004/marble_cliff_04_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_006/brick_wall_006_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Brown%2002/bark_brown_02_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric085/Fabric085_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/wood_shutter/wood_shutter_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Granite%20Tile%2004/granite_tile_04_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/playground_sand/playground_sand_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_005/brick_wall_005_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/oriented_strand_board/oriented_strand_board_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/painted_worn_brick/painted_worn_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/seaworn_sandstone_brick/seaworn_sandstone_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/bamboo_wall/bamboo_wall_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel/gravel_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Denim%20Fabric%2002/denmin_fabric_02_diff_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/blue_metal_plate/blue_metal_plate_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/stained_pine/stained_pine_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_shutter/rusty_metal_shutter_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/FabricSubstance007/FabricSubstance007_COMPILED_baseColor_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/Paper005/Paper005_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/metal_plate/metal_plate_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Trident%20Maple%20Bark/trident_maple_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/snow014/Snow014_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Leaves%20Forest%20Ground/leaves_forest_ground_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Leather%20Red%2002/leather_red_02_col_1_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/snow_02/snow_02_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/Bark/AI_GEN_bark.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/red_brick/red_brick_diff_1k.png",
+            [
+              "Bricks"
+            ]
+          ],
+          "labelStats" : {
+            "Bark" : 16,
+            "Bricks" : 16,
+            "Cement Concrete Pavement" : 10,
+            "Drywall" : 8,
+            "Fabric" : 6,
+            "Ground" : 13,
+            "Leather" : 6,
+            "Medium Particles" : 6,
+            "Metal" : 8,
+            "Paper" : 4,
+            "Rock Cliff Marble" : 15,
+            "Small Particles" : 14,
+            "Tiles And Pavers" : 18,
+            "Wood" : 25
+          }
+        },
+        "issues" : [
+          {
+            "description" : "14 classes found, including Wood, Tiles And Pavers, Bark",
+            "severity" : "debug"
+          },
+          {
+            "description" : "165 images found, automatically creating validation set",
+            "severity" : "good"
+          },
+          {
+            "description" : "Smallest class is \"Paper\" with 4 images",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Largest class is \"Wood\" with 25 images",
+            "severity" : "debug"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 1,
+          "classCount" : 14,
+          "sampleCount" : 165
+        }
+      },
+      "dataSourceID" : "CF6EA341-EEE3-480F-A93A-BBD60454003B",
+      "dataURL" : "file:///opt/LoomSort/Create%20ML%20Classifier%20Data-6be3b6b7/",
+      "itemsCount" : 165
+    },
+    "dataSourceID" : "CF6EA341-EEE3-480F-A93A-BBD60454003B",
+    "featureExtractionCheckpointMayBeAvailable" : false,
+    "finishTime" : "2026-10-14T16:53:24Z",
+    "progress" : [
+      {
+        "count" : 1,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1
+      },
+      {
+        "count" : 2,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.026497960090637207,
+          "hasValidation" : true,
+          "iterationCount" : 2,
+          "trainingAccuracy" : 0.4575757575757576,
+          "validationAccuracy" : 0.4727272727272727
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.03627800941467285,
+          "hasValidation" : true,
+          "iterationCount" : 3,
+          "trainingAccuracy" : 0.6272727272727273,
+          "validationAccuracy" : 0.6303030303030303
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.04657793045043945,
+          "hasValidation" : true,
+          "iterationCount" : 4,
+          "trainingAccuracy" : 0.7212121212121212,
+          "validationAccuracy" : 0.7212121212121212
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.06836092472076416,
+          "hasValidation" : true,
+          "iterationCount" : 5,
+          "trainingAccuracy" : 0.7757575757575758,
+          "validationAccuracy" : 0.7757575757575758
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.1487109661102295,
+          "hasValidation" : true,
+          "iterationCount" : 11,
+          "trainingAccuracy" : 0.990909090909091,
+          "validationAccuracy" : 0.9878787878787879
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21,
+        "currentRowIndex" : 0,
+        "icTrainingColumnHeader" : {
+          "elapsedTime" : 0.28977394104003906,
+          "hasValidation" : true,
+          "iterationCount" : 21,
+          "trainingAccuracy" : 1,
+          "validationAccuracy" : 1
+        },
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 30,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 35,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 40,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 45,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 50,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 55,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 60,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 65,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 70,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 75,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 80,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 85,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 90,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 95,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 100,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 105,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 110,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 115,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 120,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 125,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 130,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 135,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 140,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 145,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 150,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 155,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 160,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 165,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 170,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 175,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 180,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 185,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 190,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 195,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 200,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 205,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 210,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 215,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 220,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 225,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 230,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 235,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 240,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 245,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 250,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 255,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 260,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 265,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 270,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 275,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 280,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 285,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 290,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 295,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 300,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 305,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 310,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 315,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 320,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 325,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 330,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25000,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 1
+      }
+    ],
+    "resumableCheckpoint" : {
+      "checkpointURL" : "file:///Users/andrewsmith/Library/Caches/com.apple.dt.createml/projects/14EFC371-D6D3-439F-9FD9-59BB5C47ED49d7fe49685af737a49b5ee5147d42ec183cef8d9f/sessions/checkpoint.sessions/DF301476-67A8-40BB-BF88-E33830AA6358/training-000025000.checkpoint",
+      "createdDate" : "2026-10-14T16:53:19Z",
+      "iteration" : 25000
+    },
+    "resumableCheckpointURL" : "Checkpoints/DF301476-67A8-40BB-BF88-E33830AA6358.LoomSort4.checkpoint",
+    "snapshottableCheckpointModelURL" : "Checkpoints/DF301476-67A8-40BB-BF88-E33830AA6358.LoomSort4.checkpoint/training-000025000.checkpoint.model/checkpointModel.mlmodel",
+    "snapshottableCheckpoints" : {
+      "25000" : {
+        "createdDate" : "2026-10-14T16:53:19Z",
+        "iteration" : 25000,
+        "modelURL" : "file:///Users/andrewsmith/Library/Caches/com.apple.dt.createml/projects/14EFC371-D6D3-439F-9FD9-59BB5C47ED49d7fe49685af737a49b5ee5147d42ec183cef8d9f/sessions/checkpoint.sessions/DF301476-67A8-40BB-BF88-E33830AA6358/training-000025000.checkpoint.model/checkpointModel.mlmodel"
+      }
+    },
+    "startTime" : "2026-10-14T16:53:03Z",
+    "trainingAccuracy" : 1,
+    "trainingResults" : {
+      "imageClassifier" : {
+        "accuracy" : 1,
+        "confusionMatrix" : [
+          {
+            "actual" : "Bark",
+            "count" : 32,
+            "expected" : "Bark"
+          },
+          {
+            "actual" : "Bricks",
+            "count" : 32,
+            "expected" : "Bricks"
+          },
+          {
+            "actual" : "Cement Concrete Pavement",
+            "count" : 20,
+            "expected" : "Cement Concrete Pavement"
+          },
+          {
+            "actual" : "Drywall",
+            "count" : 16,
+            "expected" : "Drywall"
+          },
+          {
+            "actual" : "Fabric",
+            "count" : 12,
+            "expected" : "Fabric"
+          },
+          {
+            "actual" : "Ground",
+            "count" : 26,
+            "expected" : "Ground"
+          },
+          {
+            "actual" : "Leather",
+            "count" : 12,
+            "expected" : "Leather"
+          },
+          {
+            "actual" : "Medium Particles",
+            "count" : 12,
+            "expected" : "Medium Particles"
+          },
+          {
+            "actual" : "Metal",
+            "count" : 16,
+            "expected" : "Metal"
+          },
+          {
+            "actual" : "Paper",
+            "count" : 8,
+            "expected" : "Paper"
+          },
+          {
+            "actual" : "Rock Cliff Marble",
+            "count" : 30,
+            "expected" : "Rock Cliff Marble"
+          },
+          {
+            "actual" : "Small Particles",
+            "count" : 28,
+            "expected" : "Small Particles"
+          },
+          {
+            "actual" : "Tiles And Pavers",
+            "count" : 36,
+            "expected" : "Tiles And Pavers"
+          },
+          {
+            "actual" : "Wood",
+            "count" : 50,
+            "expected" : "Wood"
+          }
+        ],
+        "statsByLabel" : {
+          "Bark" : {
+            "count" : 32,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Bricks" : {
+            "count" : 32,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Cement Concrete Pavement" : {
+            "count" : 20,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Drywall" : {
+            "count" : 16,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Fabric" : {
+            "count" : 12,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Ground" : {
+            "count" : 26,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Leather" : {
+            "count" : 12,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Medium Particles" : {
+            "count" : 12,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Metal" : {
+            "count" : 16,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Paper" : {
+            "count" : 8,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Rock Cliff Marble" : {
+            "count" : 30,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Small Particles" : {
+            "count" : 28,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Tiles And Pavers" : {
+            "count" : 36,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Wood" : {
+            "count" : 50,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "validationAccuracy" : 1,
+    "validationResults" : {
+      "imageClassifier" : {
+        "accuracy" : 1,
+        "confusionMatrix" : [
+          {
+            "actual" : "Bark",
+            "count" : 16,
+            "expected" : "Bark"
+          },
+          {
+            "actual" : "Bricks",
+            "count" : 16,
+            "expected" : "Bricks"
+          },
+          {
+            "actual" : "Cement Concrete Pavement",
+            "count" : 10,
+            "expected" : "Cement Concrete Pavement"
+          },
+          {
+            "actual" : "Drywall",
+            "count" : 8,
+            "expected" : "Drywall"
+          },
+          {
+            "actual" : "Fabric",
+            "count" : 6,
+            "expected" : "Fabric"
+          },
+          {
+            "actual" : "Ground",
+            "count" : 13,
+            "expected" : "Ground"
+          },
+          {
+            "actual" : "Leather",
+            "count" : 6,
+            "expected" : "Leather"
+          },
+          {
+            "actual" : "Medium Particles",
+            "count" : 6,
+            "expected" : "Medium Particles"
+          },
+          {
+            "actual" : "Metal",
+            "count" : 8,
+            "expected" : "Metal"
+          },
+          {
+            "actual" : "Paper",
+            "count" : 4,
+            "expected" : "Paper"
+          },
+          {
+            "actual" : "Rock Cliff Marble",
+            "count" : 15,
+            "expected" : "Rock Cliff Marble"
+          },
+          {
+            "actual" : "Small Particles",
+            "count" : 14,
+            "expected" : "Small Particles"
+          },
+          {
+            "actual" : "Tiles And Pavers",
+            "count" : 18,
+            "expected" : "Tiles And Pavers"
+          },
+          {
+            "actual" : "Wood",
+            "count" : 25,
+            "expected" : "Wood"
+          }
+        ],
+        "statsByLabel" : {
+          "Bark" : {
+            "count" : 16,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Bricks" : {
+            "count" : 16,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Cement Concrete Pavement" : {
+            "count" : 10,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Drywall" : {
+            "count" : 8,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Fabric" : {
+            "count" : 6,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Ground" : {
+            "count" : 13,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Leather" : {
+            "count" : 6,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Medium Particles" : {
+            "count" : 6,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Metal" : {
+            "count" : 8,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Paper" : {
+            "count" : 4,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Rock Cliff Marble" : {
+            "count" : 15,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Small Particles" : {
+            "count" : 14,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Tiles And Pavers" : {
+            "count" : 18,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          },
+          "Wood" : {
+            "count" : 25,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 1,
+                "recall" : 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "validationEntity" : {
+    "analysedDataType" : "datasource",
+    "dataResult" : {
+      "classesCount" : 14,
+      "createdDate" : "2026-10-14T16:51:46Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+          "details" : [
+            "file:///opt/ipde/sources_mats/Chinese%20Cedar%20Bark/chinese_cedar_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Patterned%20Paving%2002/patterned_paving_02_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2004/marble_cliff_04_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Leather037/Leather037_1K-PNG_Color.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/white_stucco_02/white_stucco_02_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Granite%20Tile%2004/granite_tile_04_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/knotted_pine_bark/knotted_pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_grid/rusty_metal_grid_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Leaf%20Scattered%20Gravel/leaf_scattered_gravel_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/sparse_grass/sparse_grass_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel/gravel_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Flour/flour_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Leather%20Red%2002/leather_red_02_col_1_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/Square%20Pavers/square_pavers_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_barrel/wooden_barrel_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Asphalt%2007/asphalt_07_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/japanese_cedar_planks/japanese_cedar_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/playground_sand/playground_sand_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Paper005/Paper005_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/forest_ground_05/forest_ground_05_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/green_metal_rust/green_metal_rust_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Cardboard_02/Cardboard002_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/marble_tiles/marble_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Tiger%20Rock/tiger_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/white_stucco/white_stucco_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/FabricSubstance007/FabricSubstance007_COMPILED_baseColor_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/mud_forest/mud_forest_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Willow%2002/bark_willow_02_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/stacked_stone_wall/stacked_stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/wood_chip_path/wood_chip_path_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/metal_plate/metal_plate_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Pine%20Bark/pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/ClaySubstance001/ClaySubstance001_COMPILED_baseColor_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/dry_river_pebbles/dry_river_pebbles_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Sakura%20Bark/sakura_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/whitewashed_brick/whitewashed_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2005/marble_cliff_05_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/forest_ground_06/forest_ground_06_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/wood_table/wood_table_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Rusty%20Metal/rusty_metal_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/coated_pine/coated_pine_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/excavated_soil_wall/excavated_soil_wall_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric085/Fabric085_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/snow_02/snow_02_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Wall%2010/rock_wall_10_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/snow_01/snow_01_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Fever%20Tree%20Bark/fever_tree_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Plastic002/Plastic002_1K-PNG_Color.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/brown_floor_tiles/brown_floor_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Dark%20Rock%2002/dark_rock_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/asphalt_snow/asphalt_snow_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel%20Embedded%20Concrete%2002/gravel_embedded_concrete_02_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Ground/a_diffusemapsurfaces_diffuse_map_of_dirt_1429195436.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/multicolored_pebble_floor/multicolored_pebble_floor_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Wood/AI_GEN_wood_01.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric077/Fabric077_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/Patterned%20Terracotta%20Tiling/patterned_terracotta_tiling_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/weathered_plank_siding/weathered_plank_siding_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Gravel%20Floor%2003/gravel_floor_03_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/old_linoleum_flooring_01/old_linoleum_flooring_01_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/dry_decay_leaves/dry_decay_leaves_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/bamboo_wall_02/bamboo_wall_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/painted_worn_brick/painted_worn_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/red_brick_03/red_brick_03_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Wood/a_diffusemapsurfaces_diffuse_map_of_a_wooden_polls_462353885.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_floor_02/wooden_floor_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/snow_floor/snow_floor_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_layers/concrete_layers_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/dry_riverbed_rock/dry_riverbed_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/forest_leaves_03/forest_leaves_03_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/wood_shutter/wood_shutter_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/rocks_ground_01/rocks_ground_01_diff_1k.png",
+            [
+              "Medium Particles"
+            ],
+            "file:///opt/ipde/sources_mats/wood_planks/wood_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Brown%2001/bark_brown_01_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/seaworn_sandstone_brick/seaworn_sandstone_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_03/rusty_metal_03_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/red_brick/red_brick_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_slab_wall/concrete_slab_wall_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/Anti%20Skid%20Tiles/anti_skid_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Ground/a_diffusemapsurfaces_diffuse_map_of_mud_269142344.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/FabricSubstance003/FabricSubstance003_COMPILED_baseColor_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/Metasequoia%20Bark/metasequoia_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/snow015/Snow015_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/interior_tiles/interior_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/weathered_peeling_timber/weathered_peeling_timber_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/PlasticSubstance003/PlasticSubstance003_COMPILED_baseColor_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/plastered_wall/plastered_wall_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Rock%2002/marble_rock_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Farm%20Furrows/farm_furrows_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_10/brick_wall_10_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Cardboard%2001/Cardboard_01_color_1K.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Face%2003/rock_face_03_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/bamboo_wall_03/bamboo_wall_03_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/box_profile_metal_sheet/box_profile_metal_sheet_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/wicker013/Wicker013_1K-PNG_Color.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Bark/AI_GEN_bark.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Trident%20Maple%20Bark/trident_maple_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Eucalyptus%20Bark/eucalyptus_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/clay_plaster/clay_plaster_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/cement.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/blue_metal_plate/blue_metal_plate_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Fabric069/Fabric069_1K-PNG_Color.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/coated_pine_02/coated_pine_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/long_white_tiles/long_white_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_2670448274.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Leaves%20Forest%20Ground/leaves_forest_ground_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/plastered_wall_05/plastered_wall_05_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/broken_brick_wall/broken_brick_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/White%20Rough%20Plaster/white_rough_plaster_diff_1k.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/concrete_pavement_02/concrete_pavement_02_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_006/brick_wall_006_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/terracotta_floor_tiles/terracotta_floor_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/oriented_strand_board/oriented_strand_board_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/LeatherSubstance006/LeatherSubstance006_COMPILED_baseColor_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/dirt/dirt_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Leather%20Red%2003/leather_red_03_col_1_1k.png",
+            [
+              "Leather"
+            ],
+            "file:///opt/ipde/sources_mats/marble_rock_01/marble_rock_01_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Stone%20Tile%20Wall/stone_tile_wall_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Raw%20Wooden%20Floor%2001/raw_wooden_floor_01_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/wood_inlaid_stone_wall/wood_inlaid_stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Cliff%20Side/cliff_side_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/farm_soil/farm_soil_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_005/brick_wall_005_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/raw_plank_wall/raw_plank_wall_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Denim%20Fabric%2002/denmin_fabric_02_diff_1k.png",
+            [
+              "Fabric"
+            ],
+            "file:///opt/ipde/sources_mats/baseball_playground/baseball_playground_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/Floor%20Tiles%2006/floor_tiles_06_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/HUMAN_PHOTO_rocks.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/dark_paneled_wood/dark_paneled_wood_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/square_tiles_03/square_tiles_03_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/wooden_floor_01/wooden_floor_01_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2002/marble_cliff_02_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Tree%20Bark%2003/tree_bark_03_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Lichen%20Rock/lichen_rock_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/hinoki_planks/hinoki_planks_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/damaged_concrete_floor/damaged_concrete_floor_diff_1k.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/Stone%20Wall/stone_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Bricks/AI_GEN_Brick_03.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/snow013/Snow013_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/marble_cliff_03/marble_cliff_03_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/Japanese%20Camphor%20Bark/japanese_camphor_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Rock%2001/marble_rock_01_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/winter_leaves/winter_leaves_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/seaworn_stone_tiles/seaworn_stone_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Cement%20Concrete%20Pavement/cement_2.png",
+            [
+              "Cement Concrete Pavement"
+            ],
+            "file:///opt/ipde/sources_mats/snow014/Snow014_1K-PNG_Color.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/rough_pine_door/rough_pine_door_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/Macro%20Flour/macro_flour_diff_1k.png",
+            [
+              "Small Particles"
+            ],
+            "file:///opt/ipde/sources_mats/pine_bark/pine_bark_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Paper003/Paper003_1K-PNG_Color.png",
+            [
+              "Paper"
+            ],
+            "file:///opt/ipde/sources_mats/grey_tiles/grey_tiles_diff_1k.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Drywall/HUMAN_PHOTO_wallpaper.png",
+            [
+              "Drywall"
+            ],
+            "file:///opt/ipde/sources_mats/Marble%20Cliff%2006/marble_cliff_06_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ],
+            "file:///opt/ipde/sources_mats/stained_pine/stained_pine_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/stacked_brick_wall/stacked_brick_wall_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/LoomSort/fioaishjpjzksd/Tiles%20And%20Pavers/a_diffusemapsurfaces_diffuse_map_of_indoor_floor_tiles_3752112802.png",
+            [
+              "Tiles And Pavers"
+            ],
+            "file:///opt/ipde/sources_mats/Red%20Mud%20Stones/red_mud_stones_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/forest_floor/forest_floor_diff_1k.png",
+            [
+              "Ground"
+            ],
+            "file:///opt/ipde/sources_mats/brick_wall_11/brick_wall_11_diff_1k.png",
+            [
+              "Bricks"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Willow/bark_willow_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/bamboo_wall/bamboo_wall_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/old_wooden_floor_02/old_wooden_floor_02_diff_1k.png",
+            [
+              "Wood"
+            ],
+            "file:///opt/ipde/sources_mats/rusty_metal_shutter/rusty_metal_shutter_diff_1k.png",
+            [
+              "Metal"
+            ],
+            "file:///opt/ipde/sources_mats/Bark%20Brown%2002/bark_brown_02_diff_1k.png",
+            [
+              "Bark"
+            ],
+            "file:///opt/ipde/sources_mats/Rock%20Face%2004/rock_face_04_diff_1k.png",
+            [
+              "Rock Cliff Marble"
+            ]
+          ],
+          "labelStats" : {
+            "Bark" : 16,
+            "Bricks" : 16,
+            "Cement Concrete Pavement" : 10,
+            "Drywall" : 8,
+            "Fabric" : 6,
+            "Ground" : 13,
+            "Leather" : 6,
+            "Medium Particles" : 6,
+            "Metal" : 8,
+            "Paper" : 4,
+            "Rock Cliff Marble" : 15,
+            "Small Particles" : 14,
+            "Tiles And Pavers" : 18,
+            "Wood" : 25
+          }
+        },
+        "issues" : [
+          {
+            "description" : "14 classes found, including Wood, Tiles And Pavers, Bark",
+            "severity" : "debug"
+          },
+          {
+            "description" : "165 images found, automatically creating validation set",
+            "severity" : "good"
+          },
+          {
+            "description" : "Smallest class is \"Paper\" with 4 images",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Largest class is \"Wood\" with 25 images",
+            "severity" : "debug"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 1,
+          "classCount" : 14,
+          "sampleCount" : 165
+        }
+      },
+      "dataSourceID" : "B96A3365-302F-42F7-9D89-B60254E5E99E",
+      "dataURL" : "file:///opt/LoomSort/fioaishjpjzksd/",
+      "itemsCount" : 165
+    },
+    "dataSourceID" : "B96A3365-302F-42F7-9D89-B60254E5E99E",
+    "splitOptions" : {
+      "strategy" : {
+        "automatic" : {
+
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

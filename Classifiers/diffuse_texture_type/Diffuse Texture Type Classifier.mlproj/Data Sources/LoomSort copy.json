@@ -1,0 +1,31 @@
+{
+  "activityEntities" : [
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2026-10-14T16:49:36Z",
+        "event" : "dataSourceCreated",
+        "id" : "282C15B8-75A0-4F80-B0BE-8DACF9EFA396",
+        "subtitle" : "LoomSort copy",
+        "title" : "Data Source Created"
+      }
+    ]
+  ],
+  "createdDate" : "2026-10-14T16:49:36Z",
+  "dataPathRelativeToProjectURL" : "../../../../../LoomSort%20copy/",
+  "dataResult" : {
+    "createdDate" : "2026-10-14T16:49:36Z",
+    "dataSourceID" : "9235B5B2-BBEA-4672-9C96-E367B0E89343",
+    "dataURL" : "file:///opt/LoomSort%20copy/"
+  },
+  "dataURL" : "file:///opt/LoomSort%20copy/",
+  "experimentIDs" : [
+    "92A1A977-1BC4-4FA0-A610-87CA3B50BB6F"
+  ],
+  "id" : "9235B5B2-BBEA-4672-9C96-E367B0E89343",
+  "modifiedDate" : "2026-10-14T16:49:36Z",
+  "pathType" : 0,
+  "preferredFilename" : "LoomSort copy",
+  "title" : "LoomSort copy",
+  "version" : "1.0"
+}
