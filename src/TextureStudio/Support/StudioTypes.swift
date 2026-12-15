@@ -31,6 +31,8 @@ struct TextureRecipe: Codable {
     var textureLoomVersion: String?
     var enabledLoRAs: [String]
     var photoEnhancerModels: [String:String]? = nil
+    var loomCategoryID: String? = nil
+    var finishedDiffuse: Bool? = nil
 }
 
 struct StudioNotice: Identifiable {

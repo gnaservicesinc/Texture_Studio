@@ -27,6 +27,10 @@ final class TextureWorkspace {
     var hasEdits = false
     let textureLoom: TextureLoomStore
     private(set) var classification: String?
+    private(set) var finishedDiffuse = false
+    var loomCategoryID: String? {
+        didSet { if loomCategoryID != oldValue { classification = nil; markEdited() } }
+    }
     private let engine = TextureEngine()
     private let loomService = TextureLoomService()
     private var operation: Task<Void, Never>?
@@ -59,7 +63,7 @@ final class TextureWorkspace {
         guard let source else { return nil }
         let identity: String
         switch depthChoice {
-        case .textureLoom: identity = "\(textureLoom.package?.manifest.id ?? "missing")|\(textureLoom.package?.manifest.version ?? "")|\(textureLoom.revision)"
+        case .textureLoom: identity = "\(textureLoom.package?.manifest.id ?? "missing")|\(textureLoom.package?.manifest.version ?? "")|\(textureLoom.revision)|\(loomCategoryID ?? "auto")"
         case .attached:
             guard let attachedDepth else { return nil }
             identity = "attached|\(ObjectIdentifier(attachedDepth.image))|\(settings.attachedMapIsHeight)"
@@ -105,12 +109,31 @@ final class TextureWorkspace {
         let panel = NSOpenPanel(); panel.allowedContentTypes = [.image]; panel.prompt = "Import Photo"
         panel.begin { [weak self] response in if response == .OK, let url = panel.url { self?.importPhoto(url) } }
     }
-    func importPhoto(_ url: URL) {
+    func chooseDiffuse() {
+        let panel = NSOpenPanel()
+        panel.allowedContentTypes = [.image]
+        panel.prompt = "Import Diffuse"
+        panel.message = "Use a finished square 1K, 2K, 4K or 8K diffuse map without photo corrections."
+        panel.begin { [weak self] response in
+            if response == .OK, let url = panel.url { self?.importPhoto(url, asDiffuse: true) }
+        }
+    }
+    func importPhoto(_ url: URL, asDiffuse: Bool = false) {
         guard !isBusy else { return }
-        run("Reading photo…") {
+        run(asDiffuse ? "Reading diffuse map…" : "Reading photo…") {
             let imported = try await self.engine.importPhoto(url)
+            let size = imported.orientedImage.extent.size
+            if asDiffuse && (size.width != size.height || !TextureSettings.outputSizes.contains(Int(size.width))) {
+                throw StudioError("Use a finished square 1K, 2K, 4K or 8K map. Import Photo supports other sizes and framing.")
+            }
             let preview = try await self.engine.preview(imported.orientedImage)
             try Task.checkCancellation()
+            self.finishedDiffuse = asDiffuse
+            self.loomCategoryID = nil
+            if asDiffuse {
+                self.settings.outputSize = Int(size.width)
+                self.depthChoice = .textureLoom
+            }
             self.source = imported; self.sourcePreview = preview; self.materialCache = nil
             self.attachedDepth = nil; self.depthURL = nil; self.classification = nil
             self.decision = nil; self.result = nil; self.recipeURL = nil; self.exportURL = nil
@@ -149,13 +172,17 @@ final class TextureWorkspace {
         guard let source, let key = currentRenderKey() else { throw StudioError("Import a photo and choose a height source.") }
         var depth: TextureDepth?
         var prepared: TextureEngine.PreparedDiffuse?
+        if finishedDiffuse {
+            prepared = try await engine.finishedDiffuse(source: source, size: settings.outputSize)
+        }
         var maps: [String: MaterialModelMap] = [:]
         switch depthChoice {
         case .textureLoom:
             guard let package = textureLoom.package else { throw StudioError(textureLoom.statusDescription) }
-            activity = "Preparing diffuse and classifying the surface…"
-            prepared = try await engine.prepareDiffuse(source: source, settings: settings)
-            let prediction = try await loomService.predict(diffuse: prepared!.diffuse, package: package, overrides: textureLoom.activeOverrides())
+            activity = loomCategoryID == nil ? "Classifying the surface…" : "Generating maps for the selected category…"
+            if prepared == nil { prepared = try await engine.prepareDiffuse(source: source, settings: settings) }
+            let prediction = try await loomService.predict(diffuse: prepared!.diffuse, package: package,
+                overrides: textureLoom.activeOverrides(), categoryID: loomCategoryID)
             classification = prediction.categoryName
             maps = prediction.maps
             if let height = maps.removeValue(forKey: "height") {
@@ -245,7 +272,8 @@ final class TextureWorkspace {
         return TextureRecipe(photoPath: source.url.path, depthPath: depthURL?.path, depthChoice: depthChoice, settings: settings,
             textureLoomID: textureLoom.package?.manifest.id, textureLoomVersion: textureLoom.package?.manifest.version,
             enabledLoRAs: textureLoom.adapters.filter(\.enabled).map(\.id),
-            photoEnhancerModels: try PhotoEnhancerDescriptor.identities(settings))
+            photoEnhancerModels: finishedDiffuse ? [:] : try PhotoEnhancerDescriptor.identities(settings),
+            loomCategoryID: depthChoice == .textureLoom ? loomCategoryID : nil, finishedDiffuse: finishedDiffuse ? true : nil)
     }
     func saveRecipe() {
         guard source != nil, !isBusy else { return }
@@ -266,14 +294,23 @@ final class TextureWorkspace {
         run("Opening texture recipe…") {
             let recipe = try JSONDecoder().decode(TextureRecipe.self, from: Data(contentsOf: url))
             guard recipe.version == 4 else { throw StudioError("This recipe belongs to the previous model architecture. Import its photo to create a new recipe.") }
-            guard try PhotoEnhancerDescriptor.identities(recipe.settings) == (recipe.photoEnhancerModels ?? [:]) else { throw StudioError("This recipe uses different photo enhancer models. Open it with the matching build.") }
+            guard try recipe.finishedDiffuse == true || PhotoEnhancerDescriptor.identities(recipe.settings) == (recipe.photoEnhancerModels ?? [:]) else { throw StudioError("This recipe uses different photo enhancer models. Open it with the matching build.") }
             if recipe.depthChoice == .textureLoom {
                 guard self.textureLoom.package?.manifest.id == recipe.textureLoomID,
                       self.textureLoom.package?.manifest.version == recipe.textureLoomVersion else { throw StudioError("This recipe uses another Texture Loom build.") }
+                if let id = recipe.loomCategoryID, self.textureLoom.package?.manifest.categories.contains(where: { $0.id == id }) != true {
+                    throw StudioError("This recipe's selected material category is unavailable.")
+                }
                 guard Set(recipe.enabledLoRAs).isSubset(of: Set(self.textureLoom.adapters.map(\.id))) else { throw StudioError("Import this recipe's LoRAs before opening it.") }
             }
             let source = try await self.engine.importPhoto(URL(fileURLWithPath: recipe.photoPath))
             var depth: TextureDepth?
+            if recipe.finishedDiffuse == true {
+                guard TextureSettings.outputSizes.contains(recipe.settings.outputSize),
+                      source.orientedImage.extent.size == CGSize(width: recipe.settings.outputSize, height: recipe.settings.outputSize) else {
+                    throw StudioError("The finished diffuse map no longer matches this recipe's native grid.")
+                }
+            }
             if recipe.depthChoice == .attached {
                 guard let path = recipe.depthPath else { throw StudioError("The recipe has no attached height map.") }
                 depth = try await self.engine.importDepth(URL(fileURLWithPath: path), matching: source)
@@ -282,6 +319,8 @@ final class TextureWorkspace {
             // File loading and cancellation must leave the current document and
             // the LoRA selection shared by other windows untouched on failure.
             if recipe.depthChoice == .textureLoom { try self.textureLoom.setEnabledAdapters(Set(recipe.enabledLoRAs)) }
+            self.loomCategoryID = recipe.loomCategoryID
+            self.finishedDiffuse = recipe.finishedDiffuse == true
             self.source = source; self.attachedDepth = depth; self.depthURL = recipe.depthPath.map { URL(fileURLWithPath: $0) }
             self.settings = recipe.settings; self.depthChoice = recipe.depthChoice; self.recipeURL = url
             self.sourcePreview = preview; self.preview = preview; self.renderedPreview = .source

@@ -118,6 +118,21 @@ actor TextureEngine {
         let warnings: [String]
     }
 
+    /// A finished map already defines the material grid and its lighting.
+    func finishedDiffuse(source: TextureSource, size: Int) throws -> PreparedDiffuse {
+        let image = source.orientedImage
+        guard TextureSettings.outputSizes.contains(size), image.extent.width == CGFloat(size),
+              image.extent.height == CGFloat(size) else {
+            throw TextureError.processing("Choose a square 1K, 2K, 4K or 8K finished diffuse map.")
+        }
+        let field = image.transformed(by: CGAffineTransform(translationX: -image.extent.minX, y: -image.extent.minY))
+        let frame = try LinearColorFrame(field, context: context)
+        let corners = try TextureGeometry.projectedCorners(width: Double(size), height: Double(size),
+            xDegrees: 0, yDegrees: 0, zDegrees: 0, focalPixels: Double(size))
+        return PreparedDiffuse(diffuse: frame.color, numeric: frame.numeric, extent: field.extent, output: field.extent,
+            corners: corners, crop: field.extent, usesHDR: false, warnings: [])
+    }
+
     func prepareDiffuse(source: TextureSource, settings: TextureSettings) async throws -> PreparedDiffuse {
         guard device != nil else { throw TextureError.missingMetal }
         try Task.checkCancellation()

@@ -1,6 +1,8 @@
 # Texture Studio
 
-Texture Studio turns surface photographs into diffuse, displacement, roughness and OpenGL normal maps for Blender and other material tools. It provides photo correction, full resolution inspection and Blender export in a native macOS editor.
+Texture Studio turns finished diffuse maps or surface photographs into materials for Blender and other tools. It provides photo correction, full resolution inspection and Blender export in a native macOS editor.
+
+Choose **Import Diffuse** for a finished square 1K, 2K, 4K or 8K map, including a PNG from Loom Factory’s experimental category generator. Studio preserves the native grid and skips photo corrections. With Texture Loom selected, leave the category on automatic or choose it manually to bypass classification. Recipes save that choice. **Import Photo** remains available for framing and correction.
 
 Train custom models in [Loom Factory](https://github.com/gnaservicesinc/LoomFactory), including depth, roughness, normal and experimental RGB photo cleanup models. [Loom Workshop](https://github.com/gnaservicesinc/LoomWorkshop) trains material LoRAs against the exact base built into Texture Studio.
 

@@ -53,6 +53,7 @@ struct StudioCommands: Commands {
     @FocusedValue(\.textureWorkspace) private var workspace
     var body: some Commands {
         CommandGroup(replacing: .newItem) {
+            Button("Import Diffuse…") { workspace?.chooseDiffuse() }.disabled(workspace?.isBusy ?? true)
             Button("Import Photo…") { workspace?.choosePhoto() }.keyboardShortcut("o").disabled(workspace?.isBusy ?? true)
             Button("Open Texture Recipe…") { workspace?.chooseRecipe() }.keyboardShortcut("o", modifiers: [.command, .shift]).disabled(workspace?.isBusy ?? true)
         }

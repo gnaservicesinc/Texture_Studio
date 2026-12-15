@@ -17,71 +17,79 @@ struct MaterialInspector: View {
     var body: some View {
         Form {
             Section("Material workflow") {
-                Text("Adjust the photo and surface settings, then choose Generate Material. Open Full Quality inspects the finished map; Export Material saves all four maps for Blender.")
+                Text("Choose a diffuse map or photo, then select a category or use automatic classification. Generate Material prepares the maps for inspection and export.")
                     .font(.caption).foregroundStyle(.secondary)
                 LabeledContent("Height source") {
                     Text(workspace.activeHeightSourceLabel).multilineTextAlignment(.trailing).textSelection(.enabled)
                 }
             }
-            Section("Photo") {
-                if let source = workspace.source {
-                    Text(source.url.lastPathComponent).font(.headline).lineLimit(2)
-                    Text("\(source.pixelWidth) × \(source.pixelHeight) pixels").foregroundStyle(.secondary)
-                    CameraInfoView(source: source)
-                    if source.hdrImage != nil {
-                        Toggle("Use HDR gain map detail", isOn: $workspace.settings.useHDRGainMap)
-                        Text("HDR detail is balanced in float before the 16-bit diffuse export.")
-                            .font(.caption).foregroundStyle(.secondary)
+            if workspace.finishedDiffuse {
+                Section("Finished diffuse") {
+                    Text(workspace.source?.url.lastPathComponent ?? "").lineLimit(2)
+                    Text("Native \(workspace.settings.outputSize) px · photo corrections bypassed")
+                        .font(.caption).foregroundStyle(.secondary)
+                }
+            } else {
+                Section("Photo") {
+                    if let source = workspace.source {
+                        Text(source.url.lastPathComponent).font(.headline).lineLimit(2)
+                        Text("\(source.pixelWidth) × \(source.pixelHeight) pixels").foregroundStyle(.secondary)
+                        CameraInfoView(source: source)
+                        if source.hdrImage != nil {
+                            Toggle("Use HDR gain map detail", isOn: $workspace.settings.useHDRGainMap)
+                            Text("HDR detail is balanced in float before the 16-bit diffuse export.")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                        if !source.supportingViews.isEmpty {
+                            Toggle("Use spatial companion views", isOn: $workspace.settings.useSupportingViews)
+                            Text("\(source.supportingViews.count) supporting view(s). Only matching surface regions contribute.")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                    } else {
+                        Text("Import a diffuse map or photo to begin.").foregroundStyle(.secondary)
                     }
-                    if !source.supportingViews.isEmpty {
-                        Toggle("Use spatial companion views", isOn: $workspace.settings.useSupportingViews)
-                        Text("\(source.supportingViews.count) supporting view(s). Only matching surface regions contribute.")
-                            .font(.caption).foregroundStyle(.secondary)
+                }
+                Section("Straighten & crop") {
+                    DoubleControl(title: "Tilt X", value: $workspace.settings.rotationX, range: -70...70, suffix: "°")
+                        .help("Straighten a surface that tilts away vertically. Empty edges are cropped automatically.")
+                    DoubleControl(title: "Tilt Y", value: $workspace.settings.rotationY, range: -70...70, suffix: "°")
+                        .help("Straighten a surface that tilts away horizontally. Empty edges are cropped automatically.")
+                    DoubleControl(title: "Rotate Z", value: $workspace.settings.rotationZ, range: -180...180, suffix: "°", enforcesSliderRange: false)
+                        .help("Rotate within the photo to level horizontal or vertical surface features.")
+                    DoubleControl(title: "Lens correction", value: $workspace.settings.lensDistortion, range: -0.15...0.15)
+                        .help("Correct barrel or pincushion curvature. Leave at zero if straight features already look straight.")
+                    LabeledContent("Focal length (px)") {
+                        OptionalNumericTextField(title: "Focal length in pixels", value: $workspace.settings.focalLengthPixels, greaterThan: 0)
+                            .frame(width: 120)
                     }
-                } else {
-                    Text("Import a photo to begin.").foregroundStyle(.secondary)
+                    Text("Leave focal length blank to use the photo's camera information.")
+                        .font(.caption).foregroundStyle(.secondary)
+                    DoubleControl(title: "Crop scale", value: $workspace.settings.cropScale, range: 0.2...1, entryRange: 0...1, greaterThan: 0)
+                    DoubleControl(title: "Crop horizontal", value: $workspace.settings.cropOffsetX, range: -1...1)
+                    DoubleControl(title: "Crop vertical", value: $workspace.settings.cropOffsetY, range: -1...1)
+                    Text("The crop stays inside the transformed photo. Smaller crops let you choose a tighter surface area.")
+                        .font(.caption).foregroundStyle(.secondary)
+                    Button("Reset Transform") {
+                        workspace.settings.rotationX = 0; workspace.settings.rotationY = 0; workspace.settings.rotationZ = 0
+                        workspace.settings.cropScale = 1; workspace.settings.cropOffsetX = 0; workspace.settings.cropOffsetY = 0
+                        workspace.settings.lensDistortion = 0; workspace.settings.focalLengthPixels = nil
+                    }
+                    .help("Reset tilt, rotation, lens correction and crop. Focal length returns to the photo's camera information.")
                 }
-            }
-            Section("Straighten & crop") {
-                DoubleControl(title: "Tilt X", value: $workspace.settings.rotationX, range: -70...70, suffix: "°")
-                    .help("Straighten a surface that tilts away vertically. Empty edges are cropped automatically.")
-                DoubleControl(title: "Tilt Y", value: $workspace.settings.rotationY, range: -70...70, suffix: "°")
-                    .help("Straighten a surface that tilts away horizontally. Empty edges are cropped automatically.")
-                DoubleControl(title: "Rotate Z", value: $workspace.settings.rotationZ, range: -180...180, suffix: "°", enforcesSliderRange: false)
-                    .help("Rotate within the photo to level horizontal or vertical surface features.")
-                DoubleControl(title: "Lens correction", value: $workspace.settings.lensDistortion, range: -0.15...0.15)
-                    .help("Correct barrel or pincushion curvature. Leave at zero if straight features already look straight.")
-                LabeledContent("Focal length (px)") {
-                    OptionalNumericTextField(title: "Focal length in pixels", value: $workspace.settings.focalLengthPixels, greaterThan: 0)
-                        .frame(width: 120)
+                Section("Photo enhancers · after framing") {
+                    Text("Choose the corrections this photo needs. Repair runs first, then lighting. Originals stay untouched. Start at 1K; alpha and HDR enhancement are not supported yet.")
+                        .font(.caption).foregroundStyle(.secondary)
+                    enhancer("Repair noise / mild blur", product: "photo-repair-v1", value: $workspace.settings.photoRepairStrength)
+                    enhancer("Neutral lighting / exposure", product: "photo-lighting-v1", value: $workspace.settings.photoLightingStrength)
+                    Text("Detail generation is planned as a separate optional stage. Enhancers depend on the models included in this build; training does not automatically approve them.")
+                        .font(.caption).foregroundStyle(.secondary)
                 }
-                Text("Leave focal length blank to use the photo's camera information.")
-                    .font(.caption).foregroundStyle(.secondary)
-                DoubleControl(title: "Crop scale", value: $workspace.settings.cropScale, range: 0.2...1, entryRange: 0...1, greaterThan: 0)
-                DoubleControl(title: "Crop horizontal", value: $workspace.settings.cropOffsetX, range: -1...1)
-                DoubleControl(title: "Crop vertical", value: $workspace.settings.cropOffsetY, range: -1...1)
-                Text("The crop stays inside the transformed photo. Smaller crops let you choose a tighter surface area.")
-                    .font(.caption).foregroundStyle(.secondary)
-                Button("Reset Transform") {
-                    workspace.settings.rotationX = 0; workspace.settings.rotationY = 0; workspace.settings.rotationZ = 0
-                    workspace.settings.cropScale = 1; workspace.settings.cropOffsetX = 0; workspace.settings.cropOffsetY = 0
-                    workspace.settings.lensDistortion = 0; workspace.settings.focalLengthPixels = nil
+                Section("Manual lighting balance") {
+                    FloatControl(title: "Even out lighting", value: $workspace.settings.lightingStrength, range: 0...1)
+                    FloatControl(title: "Lighting scale", value: $workspace.settings.lightingRadius, range: 0.01...0.5)
+                    Text("Off by default; saved settings are preserved. This broad correction is optional and can change exposure; leave it off when judging a learned lighting model.")
+                        .font(.caption).foregroundStyle(.secondary)
                 }
-                .help("Reset tilt, rotation, lens correction and crop. Focal length returns to the photo's camera information.")
-            }
-            Section("Photo enhancers · after framing") {
-                Text("Choose the corrections this photo needs. Repair runs first, then lighting. Originals stay untouched. Start at 1K; alpha and HDR enhancement are not supported yet.")
-                    .font(.caption).foregroundStyle(.secondary)
-                enhancer("Repair noise / mild blur", product: "photo-repair-v1", value: $workspace.settings.photoRepairStrength)
-                enhancer("Neutral lighting / exposure", product: "photo-lighting-v1", value: $workspace.settings.photoLightingStrength)
-                Text("Detail generation is planned as a separate optional stage. Enhancers depend on the models included in this build; training does not automatically approve them.")
-                    .font(.caption).foregroundStyle(.secondary)
-            }
-            Section("Manual lighting balance") {
-                FloatControl(title: "Even out lighting", value: $workspace.settings.lightingStrength, range: 0...1)
-                FloatControl(title: "Lighting scale", value: $workspace.settings.lightingRadius, range: 0.01...0.5)
-                Text("Off by default; saved settings are preserved. This broad correction is optional and can change exposure; leave it off when judging a learned lighting model.")
-                    .font(.caption).foregroundStyle(.secondary)
             }
             Section("Height / displacement source") {
                 Picker("Source", selection: $workspace.depthChoice) {
@@ -99,6 +107,16 @@ struct MaterialInspector: View {
                 if workspace.depthChoice == .textureLoom {
                     Text(workspace.textureLoom.statusDescription)
                         .font(.caption).foregroundStyle(.secondary)
+                    if let package = workspace.textureLoom.package {
+                        Picker("Category", selection: $workspace.loomCategoryID) {
+                            Text("Automatic").tag(String?.none)
+                            ForEach(package.manifest.categories.sorted { $0.name < $1.name }, id: \.id) { category in
+                                Text(category.name).tag(Optional(category.id))
+                            }
+                        }
+                        .disabled(workspace.isBusy)
+                        .help("A manual choice bypasses classification and uses that category’s models.")
+                    }
                     Button("Manage LoRAs…") { workspace.showModels = true }
                 }
                 if workspace.depthChoice == .photoDetail {
@@ -135,6 +153,7 @@ struct MaterialInspector: View {
                         Text("\(size) × \(size)").tag(size)
                     }
                 }
+                .disabled(workspace.finishedDiffuse)
                 Picker("EXR storage", selection: $workspace.settings.exrPrecision) {
                     Text("16-bit float").tag(EXRPrecision.float16)
                     Text("32-bit float").tag(EXRPrecision.float32)

@@ -33,13 +33,14 @@ actor TextureLoomService {
         for url in temporaryCompilations { try? FileManager.default.removeItem(at: url) }
     }
 
-    func predict(diffuse: CIImage, package: TextureLoomPackage, overrides: [String: URL]) throws -> TextureLoomPrediction {
+    func predict(diffuse: CIImage, package: TextureLoomPackage, overrides: [String: URL],
+                 categoryID: String? = nil) throws -> TextureLoomPrediction {
         try Task.checkCancellation()
         let width = Int(diffuse.extent.width), height = Int(diffuse.extent.height)
         guard width > 0, height > 0, width <= 8192, height <= 8192 else { throw StudioError("Texture Loom needs a supported prepared image size.") }
-        let classification = try classify(diffuse: diffuse, package: package)
-        guard let category = package.manifest.categories.first(where: { $0.id == classification.categoryID }) else {
-            throw StudioError("The fixed Texture Loom classifier returned a dataset outside its model catalog.")
+        let classification = categoryID == nil ? try classify(diffuse: diffuse, package: package) : nil
+        guard let category = package.manifest.categories.first(where: { $0.id == (categoryID ?? classification?.categoryID) }) else {
+            throw StudioError("The selected category is unavailable in this Texture Loom package.")
         }
         let compactModels = category.models.filter { $0.architecture == TextureLoomPackage.compactArchitecture }
         if !compactModels.isEmpty {
@@ -77,7 +78,7 @@ actor TextureLoomService {
                 width: width, height: height)
             output[target] = MaterialModelMap(target: target, image: image, sourceLabel: "Texture Loom · \(category.name)")
         }
-        return TextureLoomPrediction(categoryID: category.id, categoryName: category.name, confidence: classification.confidence, maps: output)
+        return TextureLoomPrediction(categoryID: category.id, categoryName: category.name, confidence: classification?.confidence ?? 0, maps: output)
     }
 
     /// Compact exports have an immutable raw linear contract. Other installed
@@ -128,8 +129,21 @@ actor TextureLoomService {
                   description.outputDescriptionsByName[outputName]?.type == .string else {
                 throw StudioError("The fixed Texture Loom classifier has an unsupported image interface.")
             }
-            let image = classifierThumbnail(diffuse, width: shape[3], height: shape[2])
-            provider = try MLDictionaryFeatureProvider(dictionary: [inputName: MLFeatureValue(multiArray: imageTensor(image, width: shape[3], height: shape[2]))])
+            let tensor: MLMultiArray
+            if inputName == "native_rgb" {
+                try TextureLoomPackage.validateImportedClassifier(description, classifier: entry)
+                let size = diffuse.extent.size
+                guard size.width >= CGFloat(shape[3]), size.height >= CGFloat(shape[2]),
+                      size.width <= 8192, size.height <= 8192,
+                      size.width.rounded() == size.width, size.height.rounded() == size.height else {
+                    throw StudioError("Automatic classification needs at least \(shape[3]) pixels on each side. Choose a category manually to bypass it.")
+                }
+                tensor = try imageTensor(diffuse, width: Int(size.width), height: Int(size.height), bounded: false)
+            } else {
+                let image = classifierThumbnail(diffuse, width: shape[3], height: shape[2])
+                tensor = try imageTensor(image, width: shape[3], height: shape[2])
+            }
+            provider = try MLDictionaryFeatureProvider(dictionary: [inputName: MLFeatureValue(multiArray: tensor)])
         }
         let result = try classifier.prediction(from: provider)
         guard let label = result.featureValue(for: outputName)?.stringValue,
@@ -174,7 +188,7 @@ actor TextureLoomService {
         if url.pathExtension != "mlmodelc" { temporaryCompilations.append(compiled) }
         return model
     }
-    func imageTensor(_ image: CIImage, width: Int, height: Int) throws -> sending MLMultiArray {
+    func imageTensor(_ image: CIImage, width: Int, height: Int, bounded: Bool = true) throws -> sending MLMultiArray {
         var pixels = [Float](repeating: 0, count: width * height * 4)
         pixels.withUnsafeMutableBytes { context.render(image, toBitmap: $0.baseAddress!, rowBytes: width * 16,
             bounds: image.extent, format: .RGBAf, colorSpace: CGColorSpace(name: CGColorSpace.sRGB)) }
@@ -184,7 +198,11 @@ actor TextureLoomService {
         for channel in 0..<3 {
             for y in 0..<height {
                 if y % 64 == 0 { try Task.checkCancellation() }
-                for x in 0..<width { values[channel * strides[1] + y * strides[2] + x * strides[3]] = min(1, max(0, pixels[(y * width + x) * 4 + channel])) }
+                for x in 0..<width {
+                    let value = pixels[(y * width + x) * 4 + channel]
+                    guard value.isFinite else { throw StudioError("A diffuse component is not finite.") }
+                    values[channel * strides[1] + y * strides[2] + x * strides[3]] = bounded ? min(1, max(0, value)) : value
+                }
             }
         }
         return array

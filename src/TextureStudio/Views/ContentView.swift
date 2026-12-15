@@ -24,6 +24,9 @@ struct ContentView: View {
         .navigationTitle(workspace.source?.url.lastPathComponent ?? "Texture Studio")
         .toolbar {
             ToolbarItemGroup(placement: .navigation) {
+                Button { workspace.chooseDiffuse() } label: { Label("Import Diffuse", systemImage: "square.grid.3x3") }
+                    .help("Use a finished diffuse map at its native resolution")
+                    .disabled(workspace.isBusy)
                 Button { workspace.choosePhoto() } label: { Label("Import Photo", systemImage: "photo.badge.plus") }
                     .help("Import a surface photo")
                     .disabled(workspace.isBusy)

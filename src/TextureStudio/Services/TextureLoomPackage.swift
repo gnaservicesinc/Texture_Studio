@@ -26,7 +26,7 @@ struct TextureLoomPackage: Sendable {
         try Self.verify(files: manifest.files, root: self.root)
         try requireArtifact(manifest.classifier.path)
         if let weights = manifest.classifier.weightsPath { try requireArtifact(weights) }
-        if manifest.classifier.architecture == "create-ml-image-classifier-v1" {
+        if ["create-ml-image-classifier-v1", "loom-factory-texture-cnn-v2"].contains(manifest.classifier.architecture) {
             let classifierURL = try Self.resolve(manifest.classifier.path, root: self.root)
             let compiled = classifierURL.pathExtension == "mlmodelc" ? classifierURL : try MLModel.compileModel(at: classifierURL)
             defer {
@@ -140,6 +140,12 @@ struct TextureLoomPackage: Sendable {
               Set(labels).count == labels.count,
               Set(labels) == Set(classifier.labels.map(\.classifierValue)) else {
             throw StudioError("The fixed Texture Loom classifier's interface or labels do not match its dataset catalog. Rebuild Texture Studio with a complete Loom Factory export.")
+        }
+        if classifier.architecture == "loom-factory-texture-cnn-v2" {
+            guard input == "native_rgb", output == "category", let shape = feature.multiArrayConstraint?.shape.map(\.intValue),
+                  shape.count == 4, shape[2] == shape[3], [1024, 2048].contains(shape[2]) else {
+                throw StudioError("Loom Classifier V2 requires its native 1K or 2K RGB tensor contract.")
+            }
         }
         if let image = feature.imageConstraint {
             guard image.pixelsWide > 0, image.pixelsHigh > 0, image.pixelsWide <= 8192, image.pixelsHigh <= 8192,

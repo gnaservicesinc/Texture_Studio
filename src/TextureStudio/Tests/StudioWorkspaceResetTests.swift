@@ -5,6 +5,75 @@ import XCTest
 
 @MainActor
 final class StudioWorkspaceResetTests: XCTestCase {
+    func testFinishedDiffuseKeepsNativeSizeAndCategoryUntilAnotherImport() async throws {
+        let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".png")
+        defer { try? FileManager.default.removeItem(at: url) }
+        let image = CIImage(color: CIColor(red: 0.4, green: 0.5, blue: 0.6))
+            .cropped(to: CGRect(x: 0, y: 0, width: 1024, height: 1024))
+        try CIContext().writePNGRepresentation(of: image, to: url, format: .RGBA16,
+            colorSpace: XCTUnwrap(CGColorSpace(name: CGColorSpace.sRGB)))
+        let workspace = TextureWorkspace(textureLoom: TextureLoomStore(bundleRoot: nil))
+        workspace.settings.outputSize = 2048
+        workspace.importPhoto(url, asDiffuse: true)
+        try await finish(workspace)
+        XCTAssertNil(workspace.notice)
+        XCTAssertTrue(workspace.finishedDiffuse)
+        XCTAssertEqual(workspace.settings.outputSize, 1024)
+        let source = try XCTUnwrap(workspace.source)
+        let field = try await TextureEngine().finishedDiffuse(source: source, size: 1024)
+        XCTAssertEqual(field.diffuse.extent, image.extent)
+        XCTAssertEqual(field.crop, image.extent)
+        workspace.loomCategoryID = "brick"
+        let data = try JSONEncoder().encode(workspace.makeRecipe())
+        let recipe = try JSONDecoder().decode(TextureRecipe.self, from: data)
+        XCTAssertEqual(recipe.loomCategoryID, "brick")
+        XCTAssertEqual(recipe.finishedDiffuse, true)
+        workspace.importPhoto(url)
+        try await finish(workspace)
+        XCTAssertFalse(workspace.finishedDiffuse)
+        XCTAssertNil(workspace.loomCategoryID)
+    }
+
+    func testManualCategoryReopensAndInvalidatesMapsWhenChanged() async throws {
+        guard let path = ProcessInfo.processInfo.environment["LOOM_V2_PACKAGE"] else {
+            throw XCTSkip("Set LOOM_V2_PACKAGE to the Factory V2 test package.")
+        }
+        let root = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
+        try FileManager.default.createDirectory(at: root, withIntermediateDirectories: true)
+        defer { try? FileManager.default.removeItem(at: root) }
+        let url = root.appendingPathComponent("finished.png")
+        let recipe = root.appendingPathComponent("material.json")
+        let image = CIImage(color: CIColor(red: 0.42, green: 0.48, blue: 0.55))
+            .cropped(to: CGRect(x: 0, y: 0, width: 1024, height: 1024))
+        try CIContext().writePNGRepresentation(of: image, to: url, format: .RGBA16,
+            colorSpace: XCTUnwrap(CGColorSpace(name: CGColorSpace.sRGB)))
+        let store = TextureLoomStore(bundleRoot: URL(fileURLWithPath: path), storage: root.appendingPathComponent("Adapters"))
+        let categories = try XCTUnwrap(store.package?.manifest.categories)
+        let first = try XCTUnwrap(categories.first)
+        let other = try XCTUnwrap(categories.first { $0.id != first.id })
+        let original = TextureWorkspace(textureLoom: store)
+        original.settings.photoRepairStrength = 1
+        original.importPhoto(url, asDiffuse: true)
+        try await finish(original)
+        original.loomCategoryID = first.id
+        try JSONEncoder().encode(original.makeRecipe()).write(to: recipe)
+        let workspace = TextureWorkspace(textureLoom: store)
+        workspace.openRecipe(recipe)
+        try await finish(workspace)
+        XCTAssertNil(workspace.notice)
+        XCTAssertTrue(workspace.finishedDiffuse)
+        XCTAssertEqual(workspace.loomCategoryID, first.id)
+        workspace.updatePreview()
+        try await finish(workspace)
+        XCTAssertNil(workspace.notice)
+        XCTAssertEqual(workspace.classification, first.name)
+        XCTAssertFalse(workspace.materialNeedsUpdate)
+        workspace.loomCategoryID = other.id
+        XCTAssertTrue(workspace.materialNeedsUpdate)
+        XCTAssertNil(workspace.classification)
+        XCTAssertNil(workspace.result)
+    }
+
     func testOpeningAdapterWithoutABaseReportsTheModelRequirementRatherThanImportingAPhoto() {
         let workspace = TextureWorkspace(textureLoom: TextureLoomStore(bundleRoot: nil))
         workspace.openDocument(URL(fileURLWithPath: "/fixture/MyTexture.loomlora"))

@@ -5,6 +5,28 @@ import XCTest
 
 @MainActor
 final class TextureLoomInferenceIntegrationTests: XCTestCase {
+    func testFactoryV2FullFieldMinimumAndManualRouting() async throws {
+        guard let path = ProcessInfo.processInfo.environment["LOOM_V2_PACKAGE"] else {
+            throw XCTSkip("Set LOOM_V2_PACKAGE to a Factory V2 classifier fixture with depth models.")
+        }
+        let package = try TextureLoomPackage(root: URL(fileURLWithPath: path, isDirectory: true))
+        XCTAssertEqual(package.manifest.classifier.inputName, "native_rgb")
+        let service = TextureLoomService(computeUnits: .cpuOnly)
+        let field = CIImage(color: CIColor(red: 0.5, green: 0.4, blue: 0.3))
+        let result = try await service.classify(diffuse: field.cropped(to: CGRect(x: 0, y: 0, width: 1024, height: 1057)), package: package)
+        let categories = package.manifest.categories
+        XCTAssertTrue(categories.contains { $0.id == result.categoryID })
+        let small = field.cropped(to: CGRect(x: 0, y: 0, width: 64, height: 64))
+        do {
+            _ = try await service.classify(diffuse: small, package: package)
+            XCTFail("A V2 classifier must never enlarge a map to fit")
+        } catch { XCTAssertTrue(error.localizedDescription.contains("1024")) }
+        let selected = try XCTUnwrap(categories.first { $0.id != result.categoryID })
+        let prediction = try await service.predict(diffuse: small, package: package, overrides: [:], categoryID: selected.id)
+        XCTAssertEqual(prediction.categoryID, selected.id)
+        XCTAssertNotNil(prediction.maps["height"])
+    }
+
     func testPreparedModelInputRetainsFloat32DifferencesThroughImageFilters() async throws {
         let width = 8, height = 4
         let srgb = try XCTUnwrap(CGColorSpace(name: CGColorSpace.sRGB))

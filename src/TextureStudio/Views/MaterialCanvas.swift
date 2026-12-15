@@ -17,12 +17,13 @@ struct MaterialCanvas: View {
                 }
             } else {
                 ContentUnavailableView {
-                    Label("Start with a surface photo", systemImage: "square.3.layers.3d")
+                    Label("Start with a diffuse map or photo", systemImage: "square.3.layers.3d")
                 } description: {
-                    Text("Straighten the surface, balance lighting, and export a material for Blender Cycles.")
+                    Text("Use a finished diffuse map at native resolution or prepare a surface photo.")
                 } actions: {
-                    Button("Import Photo…") { workspace.choosePhoto() }
+                    Button("Import Diffuse…") { workspace.chooseDiffuse() }
                         .buttonStyle(.glassProminent)
+                    Button("Import Photo…") { workspace.choosePhoto() }
                     Button("Open Recipe…") { workspace.chooseRecipe() }
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
