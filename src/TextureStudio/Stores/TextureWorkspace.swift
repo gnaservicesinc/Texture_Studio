@@ -79,13 +79,19 @@ final class TextureWorkspace {
     var fullQualityAvailable: Bool { source != nil && (selectedPreview == .source || currentCache != nil) }
     var materialStatusText: String {
         if let cache = currentCache { return "\(cache.material.outputSize) × \(cache.material.outputSize) maps ready" }
-        return source == nil ? "Import a surface photo to begin" : "Generate material at \(settings.outputSize) × \(settings.outputSize)"
+        return source == nil ? "Import a diffuse map or surface photo to begin" : "Generate material at \(settings.outputSize) × \(settings.outputSize)"
     }
     var activeHeightSourceLabel: String {
         switch depthChoice {
-        case .textureLoom: classification.map { "Texture Loom · \($0)" } ?? "Texture Loom"
-        case .attached: depthURL?.lastPathComponent ?? "Attached height / depth map"
-        case .photoDetail: "Flat surface"
+        case .textureLoom:
+            if let classification { return "Texture Loom · \(classification)" }
+            if let loomCategoryID,
+               let name = textureLoom.package?.manifest.categories.first(where: { $0.id == loomCategoryID })?.name {
+                return "Texture Loom · \(name) (manual)"
+            }
+            return "Texture Loom"
+        case .attached: return depthURL?.lastPathComponent ?? "Attached height / depth map"
+        case .photoDetail: return "Flat surface"
         }
     }
     func cachedMaterialMapURL(_ selection: MaterialPreview) -> URL? { currentCache?.mapURL(selection) }

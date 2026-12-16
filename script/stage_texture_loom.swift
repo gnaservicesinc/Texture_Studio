@@ -158,6 +158,15 @@ func main() throws {
                         throw Failure(description: "Texture Loom's imported classifier is missing its fixed native class catalog.")
                     }
                 }
+                if entry["architecture"] as? String == "loom-factory-texture-cnn-v2" {
+                    guard inputName == "native_rgb", outputName == "category",
+                          loaded.modelDescription.inputDescriptionsByName.count == 1,
+                          constraint.shape.count == 4,
+                          constraint.shape[2].intValue == constraint.shape[3].intValue,
+                          [1024, 2048].contains(constraint.shape[2].intValue) else {
+                        throw Failure(description: "Loom Classifier V2 requires native_rgb [1, 3, 1024|2048, 1024|2048] and category output.")
+                    }
+                }
                 if let labels = entry["labels"] as? [[String: String]],
                    let actual = loaded.modelDescription.classLabels as? [String] {
                     guard Set(actual) == Set(labels.compactMap { $0["sourceLabel"] ?? $0["id"] }) else {

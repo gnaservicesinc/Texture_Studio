@@ -27,22 +27,24 @@ final class TextureLoomCompactContractTests: XCTestCase {
 
     func testCompactScalarAndNormalImagesKeepFiniteRawFloat32Values() throws {
         let width = 32, height = 40, plane = width * height
-        for map in ["depth", "normal"] {
-            let channels = map == "normal" ? 3 : 1
-            let tensor = try MLMultiArray(shape: [1, NSNumber(value: channels), NSNumber(value: height), NSNumber(value: width)], dataType: .float32)
-            let values = tensor.dataPointer.assumingMemoryBound(to: Float.self)
-            let scalar: [Float] = [-0.25, 1.25, 0.5, Float(0.5).nextUp]
-            for channel in 0..<channels {
-                for pixel in 0..<plane { values[channel * plane + pixel] = scalar[(pixel + channel) % scalar.count] }
-            }
-            let image = try TextureLoomService.materialImage(from: tensor, map: map,
-                architecture: TextureLoomPackage.compactArchitecture, width: width, height: height)
-            let output = render(image, channels: channels)
-            let components = channels == 3 ? 4 : 1
-            for pixel in 0..<plane {
+        for architecture in [TextureLoomPackage.compactArchitecture, TextureLoomPackage.compactV2SharedArchitecture] {
+            for map in ["depth", "normal"] {
+                let channels = map == "normal" ? 3 : 1
+                let tensor = try MLMultiArray(shape: [1, NSNumber(value: channels), NSNumber(value: height), NSNumber(value: width)], dataType: .float32)
+                let values = tensor.dataPointer.assumingMemoryBound(to: Float.self)
+                let scalar: [Float] = [-0.25, 1.25, 0.5, Float(0.5).nextUp]
                 for channel in 0..<channels {
-                    XCTAssertEqual(output[pixel * components + channel].bitPattern, values[channel * plane + pixel].bitPattern,
-                        "Raw compact values cannot be clipped, normalized or rounded to Float16")
+                    for pixel in 0..<plane { values[channel * plane + pixel] = scalar[(pixel + channel) % scalar.count] }
+                }
+                let image = try TextureLoomService.materialImage(from: tensor, map: map,
+                    architecture: architecture, width: width, height: height)
+                let output = render(image, channels: channels)
+                let components = channels == 3 ? 4 : 1
+                for pixel in 0..<plane {
+                    for channel in 0..<channels {
+                        XCTAssertEqual(output[pixel * components + channel].bitPattern, values[channel * plane + pixel].bitPattern,
+                            "Raw compact values cannot be clipped, normalized or rounded to Float16")
+                    }
                 }
             }
         }
@@ -86,6 +88,14 @@ final class TextureLoomCompactContractTests: XCTestCase {
         XCTAssertThrowsError(try TextureLoomPackage.validateCompactDescriptor(changed, map: "depth"))
         changed = descriptor; changed["image_size"] = 33
         XCTAssertThrowsError(try TextureLoomPackage.validateCompactDescriptor(changed, map: "depth"))
+
+        let v21 = compactV2Descriptor(shared: true)
+        XCTAssertNoThrow(try TextureLoomPackage.validateCompactDescriptor(v21, map: "depth"))
+        var badV21 = v21
+        var configV21 = badV21["architecture_config"] as! [String: Any]
+        configV21["upsampling"] = "pixel-shuffle-2x-v1"
+        badV21["architecture_config"] = configV21
+        XCTAssertThrowsError(try TextureLoomPackage.validateCompactDescriptor(badV21, map: "depth"))
     }
 
     func testPackageRequiresTheRegisteredCompactDescriptor() throws {
@@ -128,6 +138,22 @@ final class TextureLoomCompactContractTests: XCTestCase {
             "padding": "reflect-v1", "scale_channels": [32, 64, 128, 256], "blocks_per_stage": 1,
             "stage_count": 7, "upsampling": "nearest-2x-exact-repeat", "grid_multiple": 8,
             "minimum_grid_size": 32, "normal_output_transform": "none", "lora_scope": "dense-convolutions-only"]]
+    }
+
+    private func compactV2Descriptor(shared: Bool) -> [String: Any] {
+        let id = shared ? TextureLoomPackage.compactV2SharedArchitecture : TextureLoomPackage.compactV2Architecture
+        return ["schema": "loom-factory-model-v1", "status": "completed", "kind": "map", "map": "depth",
+                "architecture": id, "image_size": 32,
+                "training": ["scalar_loss": "sharp-detail-v2"],
+                "architecture_config": ["id": id, "width": 32, "blocks": 1,
+                   "input": "RGB sRGB float32 NCHW [0,1]", "output": "float32 NCHW raw linear values",
+                   "input_channels": 3, "output_channels": 1, "normal_convention": NSNull(), "head_activation": "linear",
+                   "padding": "reflect-v1", "scale_channels": [32, 64, 128, 256], "blocks_per_stage": 1,
+                   "stage_blocks": [1, 1, 1, 4, 1, 1, 1], "middle_blocks": 4, "middle_dilations": [1, 2, 2, 1],
+                   "stage_count": 7, "upsampling": shared ? "nearest-2x-exact-repeat" : "pixel-shuffle-2x-v1",
+                   "local_attention_kernels": [0, 0, 5, 5, 5, 0, 0], "stem_skip": "scaled-input-conv-v1",
+                   "context_halo": 144, "grid_multiple": 8,
+                   "minimum_grid_size": 32, "normal_output_transform": "none", "lora_scope": "dense-convolutions-only"]]
     }
 
     private func render(_ image: CIImage, channels: Int) -> [Float] {

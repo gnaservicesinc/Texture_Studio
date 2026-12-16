@@ -6,6 +6,10 @@ import CoreML
 /// There is no user preference that can replace the built-in base model.
 struct TextureLoomPackage: Sendable {
     static let compactArchitecture = "loom-factory-material-compact-naf-v1"
+    static let compactV2Architecture = "loom-factory-material-compact-naf-v2"
+    static let compactV2SharedArchitecture = "loom-factory-material-compact-naf-v2.1"
+    static let compactArchitectures: Set<String> = [compactArchitecture, compactV2Architecture, compactV2SharedArchitecture]
+    static func isCompactArchitecture(_ architecture: String) -> Bool { compactArchitectures.contains(architecture) }
     let root: URL
     let manifest: TextureLoomManifest
     init(root: URL) throws {
@@ -47,7 +51,7 @@ struct TextureLoomPackage: Sendable {
                 }
                 try requireArtifact(model.path)
                 try requireArtifact(model.weightsPath)
-                if model.architecture == Self.compactArchitecture {
+                if Self.isCompactArchitecture(model.architecture) {
                     let parent = (model.path as NSString).deletingLastPathComponent
                     let descriptorPath = parent.isEmpty ? "model.json" : parent + "/model.json"
                     try requireArtifact(descriptorPath)
@@ -62,7 +66,7 @@ struct TextureLoomPackage: Sendable {
     }
 
     static func validateGrid(architecture: String, width: Int, height: Int) throws {
-        guard architecture != compactArchitecture ||
+        guard !isCompactArchitecture(architecture) ||
             (width >= 32 && height >= 32 && width % 8 == 0 && height % 8 == 0) else {
             throw StudioError("Compact Texture Loom models need native image dimensions of at least 32 pixels and multiples of eight. Choose a compatible image size.")
         }
@@ -107,24 +111,37 @@ struct TextureLoomPackage: Sendable {
     static func validateCompactDescriptor(_ descriptor: [String: Any], map: String) throws {
         guard descriptor["schema"] as? String == "loom-factory-model-v1",
               descriptor["status"] as? String == "completed", descriptor["kind"] as? String == "map",
-              descriptor["map"] as? String == map, descriptor["architecture"] as? String == compactArchitecture,
+              descriptor["map"] as? String == map,
+              let architecture = descriptor["architecture"] as? String,
+              isCompactArchitecture(architecture),
               let configuration = descriptor["architecture_config"] as? [String: Any],
-              configuration["id"] as? String == compactArchitecture,
+              configuration["id"] as? String == architecture,
               let width = configuration["width"] as? Int, (8...256).contains(width),
               configuration["blocks"] as? Int == 1,
               let training = descriptor["training"] as? [String: Any],
-              training["scalar_loss"] as? String == "linear-detail-v1",
+              let scalarLoss = training["scalar_loss"] as? String,
+              (architecture == compactArchitecture ? scalarLoss == "linear-detail-v1"
+               : ["linear-detail-v1", "squared-structure-v1", "sharp-detail-v2"].contains(scalarLoss)),
               let size = descriptor["image_size"] as? Int, (32...8192).contains(size) else {
             throw StudioError("The compact Texture Loom model is missing its native architecture and linear output contract.")
         }
-        try validateGrid(architecture: compactArchitecture, width: size, height: size)
-        let expected: [String: Any] = ["input": "RGB sRGB float32 NCHW [0,1]",
+        try validateGrid(architecture: architecture, width: size, height: size)
+        var expected: [String: Any] = ["input": "RGB sRGB float32 NCHW [0,1]",
             "output": "float32 NCHW raw linear values", "input_channels": 3, "output_channels": map == "normal" ? 3 : 1,
             "normal_convention": map == "normal" ? "OpenGL" as Any : NSNull(), "head_activation": "linear",
             "padding": "reflect-v1", "scale_channels": [width, width * 2, width * 4, width * 8],
             "blocks_per_stage": 1, "stage_count": 7, "upsampling": "nearest-2x-exact-repeat",
             "grid_multiple": 8, "minimum_grid_size": 32, "normal_output_transform": "none",
             "lora_scope": "dense-convolutions-only"]
+        if architecture != compactArchitecture {
+            expected["stage_blocks"] = [1, 1, 1, 4, 1, 1, 1]
+            expected["middle_blocks"] = 4
+            expected["middle_dilations"] = [1, 2, 2, 1]
+            expected["upsampling"] = architecture == compactV2SharedArchitecture ? "nearest-2x-exact-repeat" : "pixel-shuffle-2x-v1"
+            expected["local_attention_kernels"] = [0, 0, 5, 5, 5, 0, 0]
+            expected["stem_skip"] = "scaled-input-conv-v1"
+            expected["context_halo"] = 144
+        }
         for (key, value) in expected {
             guard let actual = configuration[key], NSDictionary(dictionary: [key: actual]).isEqual(to: [key: value]) else {
                 throw StudioError("The compact Texture Loom model has an incompatible \(key) contract.")

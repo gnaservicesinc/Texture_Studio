@@ -42,9 +42,9 @@ actor TextureLoomService {
         guard let category = package.manifest.categories.first(where: { $0.id == (categoryID ?? classification?.categoryID) }) else {
             throw StudioError("The selected category is unavailable in this Texture Loom package.")
         }
-        let compactModels = category.models.filter { $0.architecture == TextureLoomPackage.compactArchitecture }
+        let compactModels = category.models.filter { TextureLoomPackage.isCompactArchitecture($0.architecture) }
         if !compactModels.isEmpty {
-            try TextureLoomPackage.validateGrid(architecture: TextureLoomPackage.compactArchitecture, width: width, height: height)
+            try TextureLoomPackage.validateGrid(architecture: compactModels[0].architecture, width: width, height: height)
             let metal = MTLCreateSystemDefaultDevice()
             let budget = TextureLoomPackage.compactMemoryBudget(physical: ProcessInfo.processInfo.physicalMemory,
                 recommendedMetal: metal?.recommendedMaxWorkingSetSize, allocatedMetal: UInt64(metal?.currentAllocatedSize ?? 0),
@@ -91,7 +91,7 @@ actor TextureLoomService {
             throw StudioError("The Texture Loom \(map) map does not match the image grid.")
         }
         let components = channels == 3 ? 4 : 1
-        let rawLinear = architecture == TextureLoomPackage.compactArchitecture
+        let rawLinear = TextureLoomPackage.isCompactArchitecture(architecture)
         var samples = [Float](repeating: 0, count: width * height * components)
         let strides = tensor.strides.map(\.intValue)
         let values = tensor.dataPointer.assumingMemoryBound(to: Float.self)
